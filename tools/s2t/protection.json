@@ -1,0 +1,39 @@
+{
+  "whole_file": [
+    "Plain Craft Launcher 2/GlobalSuppressions.vb"
+  ],
+  "literals": {
+    "Plain Craft Launcher 2/Application.xaml.vb": [
+      "未能加载文件或程序集"
+    ],
+    "Plain Craft Launcher 2/Modules/Base/ModNet.vb": [
+      "未能解析",
+      "无返回数据"
+    ],
+    "Plain Craft Launcher 2/Modules/Minecraft/ModCrash.vb": [
+      "确定了一种可能的解决方法，这样做可能会解决你的问题：",
+      "启动器日志.txt",
+      "PCL2 启动器日志.txt",
+      "PCL 启动器日志.txt",
+      "启动脚本.bat"
+    ],
+    "Plain Craft Launcher 2/Modules/Minecraft/ModLaunch.vb": [
+      "密码错误",
+      "https://support.microsoft.com/zh-cn/account-billing/如何更改-microsoft-帐户上的出生日期-837badbc-999e-54d2-2617-d19206b9540a",
+      "https://zh.minecraft.wiki/w/数据包#数据包版本"
+    ],
+    "Plain Craft Launcher 2/Modules/Minecraft/ModModpack.vb": [
+      "启动"
+    ],
+    "Plain Craft Launcher 2/Pages/PageLink/PageLinkMain.xaml.vb": [
+      "国内",
+      "MC中继"
+    ],
+    "Plain Craft Launcher 2/Pages/PageOther/PageOtherHelp.xaml.vb": [
+      "指南"
+    ],
+    "Plain Craft Launcher 2/Pages/PageSetup/PageSetupUI.xaml.vb": [
+      "参数无效"
+    ]
+  }
+}

@@ -1,0 +1,345 @@
+﻿<!-- 這是 PCL 的主頁自定義檔案。你可以通過修改這個檔案來自定義 PCL 主頁：新增文本、開啟網頁、啟動遊戲，等等。
+     如果你倒騰這個檔案把 PCL 玩炸了，把這個檔案直接刪除就行了。
+     下列內容均基於 WPF 框架。你可以在繼續之前先嚐試自學 XAML 與 WPF 的基礎，這能讓你更輕鬆地理解下列內容。
+     你也可以使用 Ctrl + F 快速查詢。例如，若需要改變文本顏色，則搜尋 “顏色” 即可。 -->
+
+<local:MyCard Title="純文本" Margin="0,0,0,15" CanSwap="True" IsSwapped="True">
+    <StackPanel Margin="25,40,23,15">
+        <TextBlock TextWrapping="Wrap" Margin="0,0,0,4"
+                    Text="每個 local:MyCard 代表一張卡片，你可以新增、刪除格式類似的 MyCard 來新增多個卡片。每個 TextBlock 代表一段文本，你可以在 Text 屬性中書寫任何你想寫的內容，也可以自行新增更多的 TextBlock。" />
+        <TextBlock TextWrapping="Wrap" Margin="0,0,0,4" FontSize="11"
+                    Text="你可以通過新增、刪除屬性修改樣式，例如上一行的 FontSize 就會將字號改為 11 號。" />
+        <TextBlock TextWrapping="Wrap" Margin="20,5,20,0" Foreground="#8C7721"
+                    Text="它還有許多可以調整的屬性：上一行的 Margin 調整了邊距，Foreground 則會讓文字變色。" />
+    </StackPanel>
+</local:MyCard>
+
+<local:MyCard Title="卡片、提示條" Margin="0,0,0,15" CanSwap="True" IsSwapped="True">
+    <StackPanel Margin="25,40,23,15">
+        <local:MyHint Text="local:MyHint 代表提示條。" />
+        <local:MyHint Margin="0,8,0,2" Theme="Blue"
+                    Text="將提示條的 Theme 屬性改為 Blue、Yellow 或 Red 即可修改配色。&#xA;使用左邊的那堆字元可以在任意地方手動換行，如果需要使用等號、引號等特殊字元，可以自行百度 XAML 跳脫字元。" />
+        <TextBlock TextWrapping="Wrap" Margin="0,6,0,0"
+                    Text="卡片（local:MyCard）的 Title 屬性決定了它的標題。&#xA;為卡片新增 CanSwap 屬性讓它可以被摺疊，True 代表是，False 代表否。在此基礎上，再使用 IsSwapped 屬性調整它是否預設被摺疊。" />
+    </StackPanel>
+</local:MyCard>
+
+<local:MyCard Title="長寬屬性、圖片" Margin="0,0,0,15" CanSwap="True" IsSwapped="True">
+    <StackPanel Margin="25,40,23,15">
+        <TextBlock TextWrapping="Wrap" Margin="0,0,0,4" Width="320" HorizontalAlignment="Right"
+                    Text="任意專案都可以新增 Width 與 Height 屬性來控制寬高。HorizontalAlignment 屬性可以控制對齊：Center 代表居中，Right 代表居右，例如這段文本就被居右了。" />
+        <TextBlock TextWrapping="Wrap" Margin="0,0,0,6"
+                    Text="local:MyImage 代表圖片，你需要在它的 Source 屬性中填寫一個網址或檔案路徑，它會從該處獲取圖片並顯示。通常需要使用 Height 限制它的高度。" />
+        <local:MyImage Height="50" HorizontalAlignment="Center" Source="https://www.baidu.com/img/flexible/logo/pc/result.png" />
+    </StackPanel>
+</local:MyCard>
+
+<local:MyCard Title="按鈕" Margin="0,0,0,15" CanSwap="True" IsSwapped="True">
+    <StackPanel Margin="25,40,23,15">
+        <TextBlock TextWrapping="Wrap" Margin="0,0,0,4"
+                    Text="新增 local:MyButton 即可新建一個按鈕。你需要限定它的尺寸與位置，並通過 Padding 屬性進一步控制它的內邊距。" />
+        <local:MyButton Margin="0,4,0,10" Height="35" HorizontalAlignment="Left" Padding="25,0,25,0"
+                    Text="這是一個按鈕！一個按鈕！" />
+        <TextBlock TextWrapping="Wrap" Margin="0,0,0,4"
+                    Text="你可以修改 ColorType 屬性來調整按鈕配色：Highlight 代表當前主題色，Red 代表紅色。ToolTip 屬性還可以讓你在滑鼠懸浮在上面的時候顯示提示文本。" />
+        <local:MyButton Margin="0,4,0,10" Width="250" Height="35" ColorType="Highlight"
+                    Text="把滑鼠停在這裡別動……" ToolTip="……就能看到這句話！" />
+        <TextBlock TextWrapping="Wrap" Margin="0,0,0,4"
+                    Text="local:MyTextButton 是沒有邊框的 “純文本按鈕”，其作用與 local:MyButton 一致。" />
+        <local:MyTextButton Margin="0,8,0,10" HorizontalAlignment="Center"
+                    Text="一個精簡版的文本按鈕" />
+        <TextBlock TextWrapping="Wrap" Margin="0,0,0,4"
+                    Text="按鈕可以做到很多事，具體將在 “事件” 部分介紹。" />
+    </StackPanel>
+</local:MyCard>
+
+<local:MyCard Title="自定義事件" Margin="0,0,0,15" CanSwap="True" IsSwapped="True">
+	<StackPanel Margin="25,40,23,15">
+		<TextBlock TextWrapping="Wrap" Margin="0,0,0,10"
+                    Text="將按鈕的 EventType 屬性設為 開啟網頁，然後在 EventData 屬性中寫入網址，即可通過點選按鈕開啟網頁。" />
+		<local:MyButton Height="35" HorizontalAlignment="Left" Padding="20,0,20,0"
+                    Text="開啟 Minecraft Wiki" EventType="打开网页" EventData="https://zh.minecraft.wiki/" />
+		<TextBlock TextWrapping="Wrap" Margin="0,10,0,10"
+                    Text="或者將 EventType 屬性改為 彈出視窗，然後在 EventData 屬性中寫入彈窗的標題與內容……" />
+		<local:MyButton Width="140" Height="35" HorizontalAlignment="Left" Padding="13,0,13,0"
+                    Text="顯示一個彈窗" EventType="弹出窗口" EventData="這是標題|標題與內容以豎線間隔。\n你也可以直接在其中換行。" />
+		<TextBlock TextWrapping="Wrap" Margin="0,10,0,0"
+                    Text="local:MyTextButton 同樣可以設定 EventType 與 EventData 讓它具有特定功能。" />
+		<local:MyTextButton Margin="0,8,0,0" HorizontalAlignment="Center"
+                    Text="點選開啟嗶哩嗶哩" EventType="打开网页" EventData="https://www.bilibili.com/" />
+		<TextBlock TextWrapping="Wrap" Margin="0,30,0,0"
+                    Text="自定義事件的詳細用法請參考下方的頁面。" />
+		<local:MyListItem Margin="-5,4,-5,5"
+		                  EventType="打开帮助" EventData="個性化/自定義事件.json" />
+	</StackPanel>
+</local:MyCard>
+
+<local:MyCard Title="替換標記" Margin="0,0,0,15" CanSwap="True" IsSwapped="True">
+	<StackPanel Margin="25,40,23,10">
+		<local:MyListItem Margin="-5,0,-5,8"
+		                  EventType="打开帮助" EventData="個性化/替換標記.json" />
+	</StackPanel>
+</local:MyCard>
+
+<local:MyCard Title="進階：高階自定義事件" Margin="0,0,0,15" CanSwap="True" IsSwapped="{variable:TutorialCardSwap:True}">
+	<StackPanel Margin="25,40,23,10">
+		<TextBlock TextWrapping="Wrap" Margin="0,0,0,10"
+            Text="你可以讓一個控制元件觸發多個事件。下方的例子展示了連續觸發多個事件搭配 {variable} 替換標記的效果。" />
+		<local:MyButton Height="35" HorizontalAlignment="Left" Padding="20,0,20,0" Margin="0,0,0,10"
+            Text="隱藏下方的百度 Logo" Visibility="{variable:TutorialVisibility1:Visible}">
+			<local:CustomEventService.Events>
+				<local:CustomEventCollection>
+					<local:CustomEvent Type="修改变量" Data="TutorialVisibility1|Collapsed|-" />
+					<local:CustomEvent Type="修改变量" Data="TutorialVisibility2|Visible|-" />
+					<local:CustomEvent Type="修改变量" Data="TutorialCardSwap|False|-" />
+					<local:CustomEvent Type="刷新页面" Data="-" />
+				</local:CustomEventCollection>
+			</local:CustomEventService.Events>
+		</local:MyButton>
+		<local:MyButton Height="35" HorizontalAlignment="Left" Padding="20,0,20,0" Margin="0,0,0,10"
+            Text="再次顯示 Logo 並摺疊卡片" Visibility="{variable:TutorialVisibility2:Collapsed}">
+			<local:CustomEventService.Events>
+				<local:CustomEventCollection>
+					<local:CustomEvent Type="修改变量" Data="TutorialVisibility1|Visible|-" />
+					<local:CustomEvent Type="修改变量" Data="TutorialVisibility2|Collapsed|-" />
+					<local:CustomEvent Type="修改变量" Data="TutorialCardSwap|True|-" />
+					<local:CustomEvent Type="刷新页面" Data="-" />
+				</local:CustomEventCollection>
+			</local:CustomEventService.Events>
+		</local:MyButton>
+		<local:MyImage Height="50" HorizontalAlignment="Left" Margin="0,0,0,10" Visibility="{variable:TutorialVisibility1:Visible}"
+            Source="https://www.baidu.com/img/flexible/logo/pc/result.png" />
+	</StackPanel>
+</local:MyCard>
+
+<local:MyCard Title="橫向佈局" Margin="0,0,0,15" CanSwap="True" IsSwapped="True">
+    <StackPanel Margin="25,40,23,15">
+        <TextBlock TextWrapping="Wrap" Margin="0,0,0,10"
+                    Text="你需要使用 StackPanel 在一行裡塞下多個按鈕。你可以僅在這個教學卡片的基礎上稍作調整，來實現自己的按鈕佈局。" />
+        <!-- 這是第一行 -->
+        <StackPanel Orientation="Horizontal" HorizontalAlignment="Center">
+            <local:MyButton Margin="0,0,10,0" Width="140" Height="35" HorizontalAlignment="Left" Padding="13,0,13,0" ColorType="Highlight"
+                        Text="開啟 B 站" EventType="打开网页" EventData="https://www.bilibili.com/" />
+            <local:MyButton Margin="0,0,10,0" Width="140" Height="35" HorizontalAlignment="Left" Padding="13,0,13,0"
+                        Text="進入 Hypixel" EventType="启动游戏" EventData="1.16.3|mc.hypixel.net" ToolTip="使用 Minecraft 1.16.3 進入 Hypixel" />
+            <local:MyButton Margin="0,0,10,0" Width="140" Height="35" HorizontalAlignment="Left" Padding="13,0,13,0"
+                        Text="開啟記事本" EventType="打开文件" EventData="notepad" />
+        </StackPanel>
+        <!-- 這是第二行 -->
+        <StackPanel Orientation="Horizontal" HorizontalAlignment="Center" Margin="0,10,0,0">
+            <local:MyButton Margin="0,0,10,0" Width="140" Height="35" HorizontalAlignment="Left" Padding="13,0,13,0" ColorType="Red"
+                        Text="複製召喚命令" EventType="复制文本" EventData="/execute as @a at @s run summon Creeper ~ ~2 ~" ToolTip="這條 Minecraft 命令會在每個玩家頭頂召喚一隻苦力怕！" />
+            <local:MyButton Margin="0,0,10,0" Width="140" Height="35" HorizontalAlignment="Left" Padding="13,0,13,0"
+                        Text="記憶體最佳化" EventType="内存优化" />
+            <local:MyButton Margin="0,0,10,0" Width="140" Height="35" HorizontalAlignment="Left" Padding="13,0,13,0"
+                        Text="下載百度的 Logo" EventType="下载文件" EventData="https://www.baidu.com/img/flexible/logo/pc/result.png" />
+        </StackPanel>
+    </StackPanel>
+</local:MyCard>
+
+<local:MyCard Title="列表項 1：基礎" Margin="0,0,0,15" CanSwap="True" IsSwapped="True">
+    <StackPanel Margin="25,40,23,15">
+        <TextBlock TextWrapping="Wrap" Margin="0,0,0,4"
+                    Text="你也可以使用列表項 “local:MyListItem” 來替代按鈕，其使用方式與按鈕類似。" />
+        <local:MyListItem  Margin="-5,2,-5,8"
+                    Logo="https://www.baidu.com/favicon.ico" Title="百度" Info="百度一下，你就知道！"
+                    EventType="打开网页" EventData="https://www.baidu.com/" Type="Clickable" />
+        <TextBlock TextWrapping="Wrap" Margin="0,0,0,4"
+                    Text="Logo 屬性為列表項的圖示，指定的可以是連結也可以是檔案路徑；Title 是大標題，Info 是可選的小標題（詳細資訊）；Type 如果省略，該列表項則單純只展示資訊，僅當 Type 為 Clickable 才能觸發點選效果。"/>
+        <local:MyListItem Margin="-5,2,-5,8"
+                    Logo="pack://application:,,,/images/Blocks/Grass.png"
+                    EventType="打开帮助" EventData="幫助/自定義幫助.json" Type="Clickable" />
+        <TextBlock TextWrapping="Wrap" Margin="0,0,0,4"
+                    Text="EventType、EventData 與按鈕幾乎一致。唯一不同的是，列表項不支援聯網載入幫助檔案。" />
+    </StackPanel>
+</local:MyCard>
+
+<local:MyCard Title="列表項 2：內建圖片" Margin="0,0,0,15" CanSwap="True" IsSwapped="True">
+    <StackPanel Margin="25,40,23,15">
+        <TextBlock TextWrapping="Wrap" Margin="0,0,0,4"
+                    Text="PCL 內建了一些 Minecraft 方塊與物品圖片，可以直接使用。"/>
+        <StackPanel Orientation="Horizontal" Margin="10,8,0,15" Height="30">
+            <!-- 命令方塊 -->
+            <local:MyImage Width="30" Margin="5,0,0,0" Source="pack://application:,,,/images/Blocks/CommandBlock.png"/>
+            <!-- 圓石 -->
+            <local:MyImage Width="30" Margin="5,0,0,0" Source="pack://application:,,,/images/Blocks/Cobblestone.png"/>
+            <!-- 金塊 -->
+            <local:MyImage Width="30" Margin="5,0,0,0" Source="pack://application:,,,/images/Blocks/GoldBlock.png"/>
+            <!-- 草方塊 -->
+            <local:MyImage Width="30" Margin="5,0,0,0" Source="pack://application:,,,/images/Blocks/Grass.png"/>
+            <!-- 土徑 -->
+            <local:MyImage Width="30" Margin="5,0,0,0" Source="pack://application:,,,/images/Blocks/GrassPath.png"/>
+            <!-- 鐵砧 -->
+            <local:MyImage Width="30" Margin="5,0,0,0" Source="pack://application:,,,/images/Blocks/Anvil.png"/>
+            <!-- 紅石塊 -->
+            <local:MyImage Width="30" Margin="5,0,0,0" Source="pack://application:,,,/images/Blocks/RedstoneBlock.png"/>
+            <!-- 紅石燈（亮） -->
+            <local:MyImage Width="30" Margin="5,0,0,0" Source="pack://application:,,,/images/Blocks/RedstoneLampOn.png"/>
+            <!-- 紅石燈（滅） -->
+            <local:MyImage Width="30" Margin="5,0,0,0" Source="pack://application:,,,/images/Blocks/RedstoneLampOff.png"/>
+            <!-- 雞蛋 -->
+            <local:MyImage Width="30" Margin="5,0,0,0" Source="pack://application:,,,/images/Blocks/Egg.png"/>
+            <!-- 布料（Fabric 圖示） -->
+            <local:MyImage Width="30" Margin="5,0,0,0" Source="pack://application:,,,/images/Blocks/Fabric.png"/>
+            <!-- 狐狸（NeoForge 圖示） -->
+            <local:MyImage Width="30" Margin="5,0,0,0" Source="pack://application:,,,/images/Blocks/NeoForge.png"/>
+        </StackPanel>
+        <TextBlock TextWrapping="Wrap" Margin="0,0,0,4"
+                    Text="使用時，將上方對應行的 Source 複製到 MyListItem 的 Logo 屬性處即可。"/>
+        <local:MyListItem Margin="-5,0,-5,8"
+            Logo="pack://application:,,,/images/Blocks/CommandBlock.png"
+            Title="清理垃圾" Info="使用內建的命令方塊圖片作為 Logo" EventType="清理垃圾" Type="Clickable" />
+    </StackPanel>
+</local:MyCard>
+
+<local:MyCard Title="主題色" Margin="0,0,0,15" CanSwap="True" IsSwapped="True">
+    <StackPanel Margin="25,40,23,15">
+        <TextBlock TextWrapping="Wrap" Margin="0,0,0,15"
+                    Text="你可以用類似 {DynamicResource ColorBrush5} 的格式使用 PCL 當前的主題顏色，修改末尾的數字編號以改變顏色濃度。" />
+        <StackPanel Orientation="Horizontal" HorizontalAlignment="Center" Margin="8,4">
+            <TextBlock TextWrapping="Wrap" Text=" 濃度 1 " Margin="5,0" Background="{DynamicResource ColorBrush1}" Foreground="#FFFFFF" />
+            <TextBlock TextWrapping="Wrap" Text=" 濃度 2 " Margin="5,0" Background="{DynamicResource ColorBrush2}" Foreground="#FFFFFF" />
+            <TextBlock TextWrapping="Wrap" Text=" 濃度 3 " Margin="5,0" Background="{DynamicResource ColorBrush3}" Foreground="#FFFFFF" />
+            <TextBlock TextWrapping="Wrap" Text=" 濃度 4 " Margin="5,0" Background="{DynamicResource ColorBrush4}" Foreground="#FFFFFF" />
+        </StackPanel>
+        <StackPanel Orientation="Horizontal" HorizontalAlignment="Center" Margin="8,4">
+            <TextBlock TextWrapping="Wrap" Text=" 濃度 5 " Margin="5,0" Background="{DynamicResource ColorBrush5}" />
+            <TextBlock TextWrapping="Wrap" Text=" 濃度 6 " Margin="5,0" Background="{DynamicResource ColorBrush6}" />
+            <TextBlock TextWrapping="Wrap" Text=" 濃度 7 " Margin="5,0" Background="{DynamicResource ColorBrush7}" />
+            <TextBlock TextWrapping="Wrap" Text=" 濃度 8 " Margin="5,0" Background="{DynamicResource ColorBrush8}" />
+        </StackPanel>
+        <TextBlock TextWrapping="Wrap" Margin="0,15,0,8" Foreground="{DynamicResource ColorBrush2}" Background="{DynamicResource ColorBrush6}"
+                    Text="除了字型顏色，你也可以將主題色用於背景色、邊框顏色等顏色引數。例如這行字的顏色為濃度 2，背景為濃度 6。" />
+    </StackPanel>
+</local:MyCard>
+
+<local:MyCard Title="進階：Grid 佈局" Margin="0,0,0,15" CanSwap="True" IsSwapped="True">
+    <StackPanel Margin="25,40,23,15">
+        <TextBlock TextWrapping="Wrap" Margin="0,0,0,4"
+                    Text="如果要實現更復雜的佈局，則必須使用 Grid。Grid 可以讓按鈕們自動適應視窗寬度：隨意拉伸 PCL 視窗，按鈕大小會自動改變。" />
+        <TextBlock TextWrapping="Wrap" Margin="0,0,0,10"
+                    Text="你可以上網查詢 “WPF Grid” 的相關教程，這裡僅給出一個例子，不作詳細介紹。你可以僅在這個教學卡片的基礎上稍作調整，來實現自己的按鈕佈局。" />
+        <Grid>
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="1*" />
+                <ColumnDefinition Width="1.6*" MinWidth="200" /> <!-- 第二個按鈕的寬度是第一個按鈕的 1.6 倍，且至少為 200 -->
+                <ColumnDefinition Width="150" /> <!-- 如果不打 *，則會佔用固定的寬度，也可以寫 Auto 來自適應 -->
+            </Grid.ColumnDefinitions>
+            <!-- 為按鈕新增 Grid.Column 屬性指定它所在的列，不要新增 Width 與 HorizontalAlignment 屬性 -->
+            <local:MyButton Grid.Column="0" Margin="0,0,10,0" Height="35" ColorType="Highlight"
+                        Text="開啟 B 站" EventType="打开网页" EventData="https://www.bilibili.com/" />
+            <local:MyButton Grid.Column="1" Margin="0,0,10,0" Height="35"
+                        Text="進入 Hypixel" EventType="启动游戏" EventData="1.16.3|mc.hypixel.net" ToolTip="使用 Minecraft 1.16.3 進入 Hypixel" />
+            <local:MyButton Grid.Column="2" Margin="0,0,10,0" Height="35"
+                        Text="開啟記事本" EventType="打开文件" EventData="notepad" />
+        </Grid>
+    </StackPanel>
+</local:MyCard>
+
+<local:MyCard Title="進階：圖示按鈕" Margin="0,0,0,15" CanSwap="True" IsSwapped="True">
+    <StackPanel Margin="25,40,23,15">
+        <TextBlock TextWrapping="Wrap" Margin="0,0,0,4"
+                    Text="MyIconTextButton 是一種帶有自定義向量圖示的按鈕變體，它同樣支援 EventType 與 EventData 屬性。&#xa;通過設定 Logo 屬性來控制它的圖示，設定 LogoScale 屬性還可以調整圖示的縮放比例。" />
+        <local:MyIconTextButton Margin="0,4,0,8" Height="35" HorizontalAlignment="Center"
+                    Text="檢視 SVG Path 簡介" EventType="打开网页" EventData="https://developer.mozilla.org/zh-CN/docs/Web/SVG/Tutorial/Paths"
+                    LogoScale="1.02" Logo="M1091 0H78C35 0 0 35 0 78v863c0 43 35 78 78 78H1091c43 0 78-35 78-78V78C1170 35 1134 0 1091 0z m-8 87v78H87v-78h994zM87 933V254h994v679H87v0zM724 340l-206 547a43 43 0 0 1-82-31l206-547a43 43 0 0 1 82 30zM369 545l-85 85 85 85a43 43 0 0 1-62 62l-116-116a43 43 0 0 1 0-62l116-116a43 43 0 0 1 62 61z m610-37a43 43 0 0 1 0 62l-116 116a43 43 0 0 1-62 0 43 43 0 0 1 0-62l85-85-85-85a43 43 0 0 1 62-62l116 116z" />
+        <TextBlock TextWrapping="Wrap" Margin="0,0,0,4"
+                    Text="Logo 屬性的內容是 SVG Path 的值，你需要使用 SVG 編輯器或者從圖示資源網站（如 IconFont）查詢它。不要自己寫，寫不懂的。&#xa;此外，它還有兩種 ColorType：Black（預設）和 Highlight。" />
+        <local:MyIconTextButton Margin="0,4,0,8" Height="35" HorizontalAlignment="Center"
+                    ColorType="Highlight" Text="開啟 IconFont" EventType="打开网页" EventData="https://www.iconfont.cn/"
+                    LogoScale="1" Logo="M510 959c-51-31-40-86-74-120-61-63-168-66-231-138C-5 457 196 3 593 70c231 39 407 363 250 592-67 98-198 106-277 213-23 23-11 81-55 83zM176 432c-9 176 240 167 240 9 0-80-72-145-166-111-66 23-71 49-74 101z m509 129c212 59 217-307 0-231-102 36-90 206 0 231z m-213 111c33 7 44-91 9-92-19 19-64 79-9 92z m83 0H575c23-37-8-87-46-92 3 37-11 92 27 92z" />
+        <TextBlock TextWrapping="Wrap" Margin="0,0,0,4"
+                    Text="如果只想要圖示，不要文字，還可以使用 MyIconButton。它不能設定 Text 屬性，只有一個圖示可以按。&#xa;它的 Theme 屬性可以設定為 Color（預設）、White、Black、Red。" />
+        <local:MyIconButton Margin="0,4,0,0" Width="25" Height="25" HorizontalAlignment="Center"
+                    Theme="Black" EventType="弹出窗口" EventData="事件|MyIconButton 當然也支援 EventType 和 EventData——要不然介紹它幹啥？"
+                    LogoScale="1" Logo="M149 873c47 47 101 83 162 109 63 26 130 40 199 40 69 0 136-13 199-40 61-25 115-62 162-109s83-101 109-162c26-63 40-130 40-199 0-69-13-136-40-199-25-61-62-115-109-162-46-46-101-83-162-109C648 13 580 0 511 0s-136 13-199 40c-61 25-115 62-162 109s-83 101-109 162C13 375 0 442 0 511s13 136 40 199c25 61 62 115 109 162zM97 511c0-228 185-414 414-414 228 0 414 185 414 414S740 926 511 926c-228 0-414-185-414-414z M539 244c-8-4-17-7-27-7-9 0-19 2-27 7-16 9-27 27-27 47 0 30 24 54 54 54 30 0 54-24 54-54 0-19-10-37-27-47zM566 732v-284c0-30-24-54-54-54-30 0-54 24-54 54v284c0 30 24 54 54 54 30 0 54-24 54-54z" />
+        <TextBlock TextWrapping="Wrap" Margin="0,0,0,4"
+                    Text="如果只想顯示一個圖示，不想讓它是能按的按鈕，可以使用 WPF 自帶的 Path 等繪圖控制元件，感興趣的話可以自行搜尋。想偷懶也可以把 MyIconButton 的 IsHitTestVisible 屬性改為 False……" />
+        <Path Margin="0,4,0,0" Width="20" Height="20" HorizontalAlignment="Center"
+                    Stretch="Uniform" Fill="{DynamicResource ColorBrush1}"
+                    Data="M149 873c47 47 101 83 162 109 63 26 130 40 199 40 69 0 136-13 199-40 61-25 115-62 162-109s83-101 109-162c26-63 40-130 40-199 0-69-13-136-40-199-25-61-62-115-109-162-46-46-101-83-162-109C648 13 580 0 511 0s-136 13-199 40c-61 25-115 62-162 109s-83 101-109 162C13 375 0 442 0 511s13 136 40 199c25 61 62 115 109 162zM97 511c0-228 185-414 414-414 228 0 414 185 414 414S740 926 511 926c-228 0-414-185-414-414z M539 244c-8-4-17-7-27-7-9 0-19 2-27 7-16 9-27 27-27 47 0 30 24 54 54 54 30 0 54-24 54-54 0-19-10-37-27-47zM566 732v-284c0-30-24-54-54-54-30 0-54 24-54 54v284c0 30 24 54 54 54 30 0 54-24 54-54z" />
+    </StackPanel>
+</local:MyCard>
+
+<local:MyCard Title="進階：聯網主頁" Margin="0,0,0,15" CanSwap="True" IsSwapped="True">
+    <StackPanel Margin="25,40,23,15">
+        <TextBlock TextWrapping="Wrap" Margin="0,0,0,10"
+                    Text="如果你在嘗試製作聯網更新的主頁，可以檢視下方的 GitHub 討論頁。&#xa;你可以根據其中的介紹為主頁新增版本號檢查以節省流量，也可以通過檢查 Referer 和 User Agent 來確定對方的 PCL 版本。" />
+        <local:MyButton Margin="0,0,0,8" Height="35" HorizontalAlignment="Center" Padding="20,0,20,0"
+                    Text="開啟 GitHub 討論頁" EventType="打开网页" EventData="https://github.com/Meloong-Git/PCL/discussions/2528" />
+    </StackPanel>
+</local:MyCard>
+
+<!-- 
+
+全部通用的屬性：
+ - Width、Height：設定寬度與高度
+ - ToolTip：設定滑鼠指向時的提示文本
+ - Margin：調整外邊距（格式為 左,上,右,下。例如 Margin="0,0,0,2" 即為 2 單位的下邊距）
+ - HorizontalAlignment：設定橫向對齊方式；居左：Left、居中：Center、居右：Right、拉伸（預設）：Stretch
+ - VerticalAlignment：設定縱向對齊方式；居上：Top、居中：Center、居下：Bottom、拉伸（預設）：Stretch
+ - IsHitTestVisible：該控制元件是否響應互動（點選、指向動畫等）；True 為是（預設），False 為否
+
+TextBlock（純文本）：
+ - Text：設定顯示的文本（如果要使用引號等特殊字元，自行百度 XAML 轉義）
+ - TextWrapping：開啟自動換行
+ - FontSize：設定字號
+ - FontWeight：設定為 Bold 時，文字加粗
+ - Foreground：調整前景顏色（十六進位制字串，例如 #FF010203 代表 ARGB 中的 255,1,2,3。前兩位代表不透明度，FF 為全不透明，00 為全透明）
+
+local:MyImage（圖片）：
+ - Source：要顯示的圖片的網址，或 PCL 內建圖片位置
+ - FallbackSource：當 Source 首次下載失敗時，會從該備用地址載入圖片
+ - LoadingSource：正在下載網路圖片時顯示的本地圖片（不支援聯網下載）；預設為 pack://application:,,,/images/Icons/NoIcon.png
+ - EnableCache：若圖片是聯網獲取的，是否將圖片儲存到本地快取，在 7 天內不再重新下載；True 為是（預設），False 為否
+
+local:MyCard（卡片）：
+ - Title：設定顯示的標題文本
+ - CanSwap：卡片是否可以摺疊，True 為是，False 為否
+ - IsSwapped：卡片是否預設摺疊，要求 CanSwap 必須為 True
+ - HorizontalAlignment：若使用，要求 CanSwap 必須為 False
+ - UseAnimation：是否在展開等高度改變時觸發動畫；True 為是（預設），False 為否
+ - SwapLogoRight：卡片摺疊時的箭頭是朝下還是朝右；True 為朝右，False 為朝下（預設）
+ - HasMouseAnimation：是否在滑鼠指向時改變卡片顏色；True 為是（預設），False 為否
+
+local:MyHint（提示條）：
+ - Text：設定顯示的文本（&#xA; 代表換行）
+ - Theme：設定顏色主題（Blue、Yellow 或 Red）
+
+local:MyButton（按鈕）：
+ - Text：設定顯示的文本
+ - Padding：設定內邊距，格式與 Margin 一致
+ - ColorType：設定顏色主題（Highlight 為當前啟動器的主題顏色，Red 為紅色，預設為黑色）
+ - EventType、EventData：觸發特定事件
+
+local:MyTextButton（文本按鈕）：
+ - Text：設定顯示的文本
+ - EventType、EventData：觸發特定事件
+
+local:MyListItem（列表項）：
+ - Logo：列表項的圖示（所指定的可以是連結也可以是檔案路徑）
+ - Title：列表項的大標題
+ - Info：列表項的詳細資訊，它將會以灰色顯示在大標題下方
+ - Type：若留空僅單純展示資訊，設定為 Clickable 觸發相應活動
+
+local:MyIconTextButton（帶圖示的按鈕）：
+ - Text：設定顯示的文本
+ - Logo：設定顯示的圖示
+ - LogoScale：設定圖示的縮放，預設為 1
+ - ColorType：設定顏色主題（Highlight 為當前啟動器的主題顏色，預設為黑色）
+ - EventType、EventData：觸發特定事件
+
+local:MyIconButton（圖示按鈕）：
+ - Logo：設定顯示的圖示
+ - LogoScale：設定圖示的縮放，預設為 1
+ - Theme：設定顏色主題，Color（預設）為當前啟動器的主題顏色，也可設定為 White、Black、Red
+ - EventType、EventData：觸發特定事件
+
+預設會宣告以下名稱空間：
+ - xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+ - xmlns:sys="clr-namespace:System;assembly=mscorlib"
+ - xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+ - xmlns:local="clr-namespace:PCL;assembly=Plain Craft Launcher 2"
+除此之外，不能宣告其他名稱空間。
+
+-->

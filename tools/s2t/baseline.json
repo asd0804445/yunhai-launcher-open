@@ -1,0 +1,1058 @@
+{
+  "Plain Craft Launcher 2/Application.xaml": {
+    "han_stripped_sha256": "dfe6d126ceebe5d50ec6e14b84abe894a283694ddc98f7b53105bea875c329bd",
+    "full_sha256": "b5f83d739155a3826106f941266cc85d6a6459dc38e2f995ee911c233233e659",
+    "bom": true,
+    "newline": "lf"
+  },
+  "Plain Craft Launcher 2/Application.xaml.vb": {
+    "han_stripped_sha256": "4ed8569dbf3ae63a456106bb78b7adb214711da1e23ab8f212b60c1dce7d162a",
+    "full_sha256": "618dc3df7bd2fc1a20461a24c781f59acb6bb03f4a5906a70028c119ea35a1f5",
+    "bom": true,
+    "newline": "lf"
+  },
+  "Plain Craft Launcher 2/Controls/Behaviors/ClipboardInterceptor.vb": {
+    "han_stripped_sha256": "0d9a3f2a643c0cfc1498842b4c8d39982e8a7bbed4cb7d46a057e38075e9afa8",
+    "full_sha256": "625f62780cab449686fdd5fe5eb107552c163c3c6387d17778d25150f0f2ebb2",
+    "bom": true,
+    "newline": "lf"
+  },
+  "Plain Craft Launcher 2/Controls/Behaviors/Interfaces.vb": {
+    "han_stripped_sha256": "f7a398cffdd3b8bdbc9ac5ce07f9a33a261e8d688225ea94af46dc9772e0ba40",
+    "full_sha256": "8fc49f460966081e296394a103fc0a2db011d7fb55e57d55ea61399bd4ff5d4f",
+    "bom": true,
+    "newline": "lf"
+  },
+  "Plain Craft Launcher 2/Controls/Behaviors/LazyLoadBehavior.vb": {
+    "han_stripped_sha256": "548f296d6d0c6734e662a738e95239b838c31965113a39379d75e74152606d66",
+    "full_sha256": "ab325f0b72b07847a60f80f61a1f56dc9077af4f4818ba180ef98568c1faa21e",
+    "bom": true,
+    "newline": "lf"
+  },
+  "Plain Craft Launcher 2/Controls/MyButton.xaml": {
+    "han_stripped_sha256": "c4c042b263be82b155841eb3072b13b60bc4f235b0970a6dedbfeeb7b511cbe4",
+    "full_sha256": "1d2e51d2f0ae68b0647a241e55696caf31b4a04d2ae95d0c5f7a17c0aa51d155",
+    "bom": true,
+    "newline": "lf"
+  },
+  "Plain Craft Launcher 2/Controls/MyButton.xaml.vb": {
+    "han_stripped_sha256": "7522dff9c3bef1b3b37de4452fe227fe07f39872a298b61c3de8c373a1de03ca",
+    "full_sha256": "4b6094956539fd8b027a0ad5285d7d6778419601df0ce7ecec78915d6dcdadc2",
+    "bom": true,
+    "newline": "lf"
+  },
+  "Plain Craft Launcher 2/Controls/MyCard.vb": {
+    "han_stripped_sha256": "22483a5416b7cf41797bb130393168cb746bbbeba2e7d6fa18495392c8570542",
+    "full_sha256": "16e34d13d6cfe2a904a6aaed9f61940d1afd637ed80dd09ead3b4224e0295893",
+    "bom": true,
+    "newline": "lf"
+  },
+  "Plain Craft Launcher 2/Controls/MyCheckBox.xaml": {
+    "han_stripped_sha256": "a14c6bd3e5784c18e1a724280ebd157a468ea398d5196f9bef57c037dd0745dc",
+    "full_sha256": "bca9e069c37065146a0ccabccd3a55f68660c047c8d52093d5f4ba007e4c5881",
+    "bom": true,
+    "newline": "lf"
+  },
+  "Plain Craft Launcher 2/Controls/MyCheckBox.xaml.vb": {
+    "han_stripped_sha256": "8cc4e33b7847c13c24a55112f73c6201940eda5e3c449f4bfd476e99b37c09cd",
+    "full_sha256": "a0c8e5e19e6bd1ee4647d692a221a79031eae6a3cc600ce9dc60ca50ce417639",
+    "bom": true,
+    "newline": "lf"
+  },
+  "Plain Craft Launcher 2/Controls/MyComboBox.vb": {
+    "han_stripped_sha256": "33653b9226814eda3b23e3dd0242680138d8cc0de563deb933a1066e6a4322dc",
+    "full_sha256": "c3d437219ee535da33fccc2f52d4c1388fb0d5cb4701a47dc86cb3fbb9ff9b3e",
+    "bom": true,
+    "newline": "lf"
+  },
+  "Plain Craft Launcher 2/Controls/MyComboBoxItem.vb": {
+    "han_stripped_sha256": "5f917aa456879bac6d20860a70c3cad5b08db2fd2ff64237d18ef612a8c28e05",
+    "full_sha256": "78464872bd871d7a7eda964a77cac19699d289d09a2a660694881bf1a7a65700",
+    "bom": true,
+    "newline": "lf"
+  },
+  "Plain Craft Launcher 2/Controls/MyDropShadow.vb": {
+    "han_stripped_sha256": "98b319c4e901469a96c473b4ca6b81930d2320ff0c6615152cf31e66459eb44d",
+    "full_sha256": "e6cb0ad8962486de76baba38dd0e4d4afc956fd7d7e73e265cbd110faeb59816",
+    "bom": true,
+    "newline": "lf"
+  },
+  "Plain Craft Launcher 2/Controls/MyExtraButton.xaml": {
+    "han_stripped_sha256": "d48a8fee29718011563d6beb5453847938a38cd2286984aa8f6d6c61d255b659",
+    "full_sha256": "06d318dc595fd8d4856903c5ca56f0d0694af1b9cce0f5837ea2085862185ffb",
+    "bom": true,
+    "newline": "lf"
+  },
+  "Plain Craft Launcher 2/Controls/MyExtraButton.xaml.vb": {
+    "han_stripped_sha256": "51fab7c48b4668f475a1009c05f9b64aee2b5f66217bf5e899c72dfe21d6e6c5",
+    "full_sha256": "87a9b0e6e48068a06dbd5846bcc983e069f64d36771396513370d644c76423f5",
+    "bom": true,
+    "newline": "lf"
+  },
+  "Plain Craft Launcher 2/Controls/MyExtraTextButton.xaml": {
+    "han_stripped_sha256": "db0820bf4f73ef99d66f177cfffd19957866f737a26529b46d2300d1a0150e06",
+    "full_sha256": "3341ac766edc0124cbc7b23c5387d8feed25da2fadd8aed8edfa20f3367b7abf",
+    "bom": true,
+    "newline": "lf"
+  },
+  "Plain Craft Launcher 2/Controls/MyExtraTextButton.xaml.vb": {
+    "han_stripped_sha256": "c4f0d7020e700ad49c628cd3221d0b01c8433a4fc23e7e752330a0f4b7473231",
+    "full_sha256": "1009065e6d280c93df7231792d6782dbe850ff175201dbe9e628d249486f7f90",
+    "bom": true,
+    "newline": "lf"
+  },
+  "Plain Craft Launcher 2/Controls/MyHint.xaml": {
+    "han_stripped_sha256": "15e7b549a7db2b32cf67910930f49c1feba27acc3f96abae48d5fef8884067b3",
+    "full_sha256": "943318653a68c45e85ad2e0692a2dcd0e06411cd87c823461a5f6b5409db2e57",
+    "bom": true,
+    "newline": "lf"
+  },
+  "Plain Craft Launcher 2/Controls/MyHint.xaml.vb": {
+    "han_stripped_sha256": "56afc6bd7c02880b7b371e8826ea2a2191fcf1bc94a82d9a4159227222fe8c2a",
+    "full_sha256": "f49fa61f319d8fe8ce4801a4479cdeadc2121fd4749bf5817da8a11323582a06",
+    "bom": true,
+    "newline": "lf"
+  },
+  "Plain Craft Launcher 2/Controls/MyIconButton.xaml": {
+    "han_stripped_sha256": "ba625771032cee76cb0588907ec25c0ef0b92877416470238859ed5ee42b6ca2",
+    "full_sha256": "c587fb19605d6aa652ebd43142da7d77b595e7631eb4b05ec7fa436dcabf212c",
+    "bom": true,
+    "newline": "lf"
+  },
+  "Plain Craft Launcher 2/Controls/MyIconButton.xaml.vb": {
+    "han_stripped_sha256": "8f7593aab4c7a6749cc934746735d6930a45a0b262bee3be00209b1351c17e3f",
+    "full_sha256": "bcb7910d7637a1252dd31ad956a86f95a69815fecee0c20408f8da4b84260ecb",
+    "bom": true,
+    "newline": "lf"
+  },
+  "Plain Craft Launcher 2/Controls/MyIconTextButton.xaml": {
+    "han_stripped_sha256": "7da2b32ab23d20ee6f24f7ebff838d4fa21e03b08166b05f9bbfb2e643b08b8a",
+    "full_sha256": "e01fa05877213655f9be8e57c945637951cf158a8062477925e8a02f0c7d2924",
+    "bom": true,
+    "newline": "lf"
+  },
+  "Plain Craft Launcher 2/Controls/MyIconTextButton.xaml.vb": {
+    "han_stripped_sha256": "c56516dd8cd17ef1e8359fa529d8dd43d1f1f786e2bcfe24bc88a071ae2e023a",
+    "full_sha256": "46d9910c279ce9369a2decdb20174b3816958a6ec12e006d4346f1127298ba7f",
+    "bom": true,
+    "newline": "lf"
+  },
+  "Plain Craft Launcher 2/Controls/MyImage.vb": {
+    "han_stripped_sha256": "ef73b1d63f8cf739efbe9047c06c0168577590161fede544bd0c5488a3a56e37",
+    "full_sha256": "56291a6de31903955afdbf44f000d38b22fe14ebd4e47495835b4fe8e075d89a",
+    "bom": true,
+    "newline": "lf"
+  },
+  "Plain Craft Launcher 2/Controls/MyListItem.xaml": {
+    "han_stripped_sha256": "865ed50b599116ca9c5ef0a59bdbb297449bc8234d74eaf3a858c58ccf6a2a45",
+    "full_sha256": "87e5eac73cdb8e071548a3204c3ec844ec3b3af13365e8b2d2a7659c5189c701",
+    "bom": true,
+    "newline": "lf"
+  },
+  "Plain Craft Launcher 2/Controls/MyListItem.xaml.vb": {
+    "han_stripped_sha256": "182b7ee68d8e97d5b7e5176737637c9497f42a1270d95d78fdc2aa91178b085a",
+    "full_sha256": "6fac637c2bb317282b30ecf579c632162d7810d7a4ff4f9f0b8050e428875813",
+    "bom": true,
+    "newline": "lf"
+  },
+  "Plain Craft Launcher 2/Controls/MyLoading.xaml": {
+    "han_stripped_sha256": "f564047d5ebe2b0e4720c0fb0088952bd5a5b46ae0f2f052eda2c955c0119263",
+    "full_sha256": "3c3ae27bcf52c66590179a915cd0a34baf1e3593a358346cfe075af244af4cf3",
+    "bom": true,
+    "newline": "lf"
+  },
+  "Plain Craft Launcher 2/Controls/MyLoading.xaml.vb": {
+    "han_stripped_sha256": "f86d8ba5800eb67371a1ca8c66b4d4399b36f29d1a7987cce6408ecd3c46adcd",
+    "full_sha256": "47110363a73e42df359c679944c7e7fb4bfab530d59b5c5a8c470e26b0febf8e",
+    "bom": true,
+    "newline": "lf"
+  },
+  "Plain Craft Launcher 2/Controls/MyMenuItem.vb": {
+    "han_stripped_sha256": "713f382c575fd7c60a9631cd4e733c30aacab61e424b837d114059d2a3e7220f",
+    "full_sha256": "c61145c0a122dcb529d78893383310a17c0b5662715ba64e36dac40321ff1543",
+    "bom": true,
+    "newline": "lf"
+  },
+  "Plain Craft Launcher 2/Controls/MyMsg/MyMsgInput.xaml": {
+    "han_stripped_sha256": "b189e4141dfb82ec5b321052f1a84cadefd55fa2c46f7366e732b76558a8fc11",
+    "full_sha256": "8d2487e81536db6a7cfc6d021dd2c70f7e11cd88200c387382655a949366ace2",
+    "bom": true,
+    "newline": "lf"
+  },
+  "Plain Craft Launcher 2/Controls/MyMsg/MyMsgInput.xaml.vb": {
+    "han_stripped_sha256": "6be2bba5c07deadd9eac8eb5071901ea54236c2f5541aeec29211ceee7006325",
+    "full_sha256": "523fe356dcce6a5462ba9629e96d69928de5328ecc29e700adb8cfde8799bea0",
+    "bom": true,
+    "newline": "lf"
+  },
+  "Plain Craft Launcher 2/Controls/MyMsg/MyMsgSelect.xaml": {
+    "han_stripped_sha256": "b78baa37ba4462ce297900bea2714e19dc94e9cc0b03eafc7b7cf02fa0ad451c",
+    "full_sha256": "67e44093e164728d68ddfb5a7903f0eaf637bafb1eca3afdd343a803dd181c38",
+    "bom": true,
+    "newline": "lf"
+  },
+  "Plain Craft Launcher 2/Controls/MyMsg/MyMsgSelect.xaml.vb": {
+    "han_stripped_sha256": "d86d8a8f022957c3d37b279a1b40a849c47b62b670cb8caf4fc2ebae1cb67ff8",
+    "full_sha256": "277295247cfdacf22c6f0f8368a6ea93d44bc511c659d1e4e170e92861436c3a",
+    "bom": true,
+    "newline": "lf"
+  },
+  "Plain Craft Launcher 2/Controls/MyMsg/MyMsgText.xaml": {
+    "han_stripped_sha256": "ea52509e6f01cf3def430f5a064846a16fcee2d590dad4023577dd42178b171c",
+    "full_sha256": "db84a02f889cc249470d6509e23b2e9f5b5ce97c6a65315d1445b910d4fa3d23",
+    "bom": true,
+    "newline": "lf"
+  },
+  "Plain Craft Launcher 2/Controls/MyMsg/MyMsgText.xaml.vb": {
+    "han_stripped_sha256": "675e271d1136aa7288cce75565e1ff33a867048cd1cae106494b516905da2625",
+    "full_sha256": "ca9442fa214dbf07a19ca3da91b356e34128fd3ad4ce97aadfc1e0271b8f3fa3",
+    "bom": true,
+    "newline": "lf"
+  },
+  "Plain Craft Launcher 2/Controls/MyPageLeft.vb": {
+    "han_stripped_sha256": "31833d2358120b00ff501040d8318a7e92d381a753766d89edeec934d225093e",
+    "full_sha256": "aaa07347296bad9c2c20698691e4a0a2fee6e17249391fac30f4ef547c33d711",
+    "bom": true,
+    "newline": "lf"
+  },
+  "Plain Craft Launcher 2/Controls/MyPageRight.vb": {
+    "han_stripped_sha256": "a4e0ad87d19f18ea3a68340561a2ea3e277696ff073e9b86727712700b15f114",
+    "full_sha256": "ea6637f6cbe6a11ada18f683f2f843ac05ec64502617334a2a8f877076fcda16",
+    "bom": true,
+    "newline": "lf"
+  },
+  "Plain Craft Launcher 2/Controls/MyRadioBox.xaml": {
+    "han_stripped_sha256": "22629c0cb69fe3ecda82878aab379a23888e50df2aeb00df02cfc76d0490420a",
+    "full_sha256": "56d312c4b34132c9f5469b4a1133100224706f508a020d3c0fcb9bd7d296111a",
+    "bom": true,
+    "newline": "lf"
+  },
+  "Plain Craft Launcher 2/Controls/MyRadioBox.xaml.vb": {
+    "han_stripped_sha256": "1a6044e25a31f38277cdd42e63a4e5254eb2a0b32eb24550bf583612084bbdba",
+    "full_sha256": "b736524d8fc1dac27acb7589488e09b204387f3477fc09e197cf0ced783e05a2",
+    "bom": true,
+    "newline": "lf"
+  },
+  "Plain Craft Launcher 2/Controls/MyRadioButton.xaml": {
+    "han_stripped_sha256": "811cd99c34ae10ed2ff3ed92b7b0ce1ae2b7c676c82b562bda8859ac722764ce",
+    "full_sha256": "1d9785d72d519676dc7a6c23b01a43d14c0f47216025a243209902d99a0236e8",
+    "bom": true,
+    "newline": "lf"
+  },
+  "Plain Craft Launcher 2/Controls/MyRadioButton.xaml.vb": {
+    "han_stripped_sha256": "15c73cf80ec3687adc3063a00a610b09ed7f80dcac8d6af4f0d8a42151a02d21",
+    "full_sha256": "c8b3a039f124ead91172c55f4eef780762de0b91e0fd2c7511b627b049da1f86",
+    "bom": true,
+    "newline": "lf"
+  },
+  "Plain Craft Launcher 2/Controls/MyResizer.vb": {
+    "han_stripped_sha256": "3c8896abb036f3957a2cdd80fc12de11c1745c43f95b181315af57b4d79b9e2d",
+    "full_sha256": "b6bc1a1dd001166dce0c0e25bd4f07f7b605313405be552c134c8963a8692442",
+    "bom": true,
+    "newline": "lf"
+  },
+  "Plain Craft Launcher 2/Controls/MyScrollBar.vb": {
+    "han_stripped_sha256": "dc24cee63bde1b6183a9525f3d34edfbb28c1d951f1244a0b8447f8f312ec356",
+    "full_sha256": "db25e34da75c0f8a0434dc86033dff524d8346ca398b1b36223f91c180b10f79",
+    "bom": true,
+    "newline": "lf"
+  },
+  "Plain Craft Launcher 2/Controls/MyScrollViewer.vb": {
+    "han_stripped_sha256": "ce3ec6d73bd8f8442e5061924d73d5ee9ff4bcc47b4c3efc5eb728048ac6f100",
+    "full_sha256": "6fd8ecaa7b1726d73860c5a4aee35c3ae6d8fb6330a00a48de4a856162d9f5ae",
+    "bom": true,
+    "newline": "lf"
+  },
+  "Plain Craft Launcher 2/Controls/MySearchBox.xaml": {
+    "han_stripped_sha256": "49e2ed2366e923e1e1126cd08353e9f0ebf8427d3788a6f26da97d9124966f89",
+    "full_sha256": "5ca89ed4eb468083500062d5890441c67e25e1c567885170058a013ea163a3a4",
+    "bom": true,
+    "newline": "lf"
+  },
+  "Plain Craft Launcher 2/Controls/MySearchBox.xaml.vb": {
+    "han_stripped_sha256": "c820fb8596689d92071cfbe556e79590ab1685565dab65bbf7a1c04a7d631e13",
+    "full_sha256": "527f527565f9ba6416eab67415c2356e8e185bee4e4fe97f6b098f388811cab5",
+    "bom": true,
+    "newline": "lf"
+  },
+  "Plain Craft Launcher 2/Controls/MySlider.xaml": {
+    "han_stripped_sha256": "4fc633daf62ab8cb783536da10e0f0ea79abf4ac6b13c297a7bacce248e0f113",
+    "full_sha256": "2f3243f86461cbff7e4e9acc73b940bcd0162dbd600ea0c72dc1399cb2fb26ff",
+    "bom": true,
+    "newline": "lf"
+  },
+  "Plain Craft Launcher 2/Controls/MySlider.xaml.vb": {
+    "han_stripped_sha256": "06d54263cdab551ec1851085401ff909025ca2f40f5a269741de6b2288cff2e3",
+    "full_sha256": "70a8038010b328c1382b2536271daeae12a46c733f6a66e1c25d7a4700e60b8c",
+    "bom": true,
+    "newline": "lf"
+  },
+  "Plain Craft Launcher 2/Controls/MySliderDot.xaml": {
+    "han_stripped_sha256": "18a4ddb6c206929b774bf247f068943e61fb7393bcc8206e6e820aa4d1cd32fa",
+    "full_sha256": "319203ccd8dd63b84d4cb89cd51bab0a162c8768fb8cc98fff163acd7433d142",
+    "bom": true,
+    "newline": "lf"
+  },
+  "Plain Craft Launcher 2/Controls/MySliderDot.xaml.vb": {
+    "han_stripped_sha256": "a6a695ed38ac8e47f2b6078a0feced6ef4852cbfccd36126d9cc1f8d9b47b2c9",
+    "full_sha256": "ffebc971df268cc886a4d67e58caade8131f1c86450d07e1586b99ec13d3922e",
+    "bom": true,
+    "newline": "lf"
+  },
+  "Plain Craft Launcher 2/Controls/MyTextBox.vb": {
+    "han_stripped_sha256": "2fd3e5d05424b72d93d21afcd58d622e725cb6c16eb208865ba528527e89ab61",
+    "full_sha256": "934d1a550d7aec3f1448fdcae2528b1e30b1654dda4cee2fb2b9639885c7f27b",
+    "bom": true,
+    "newline": "lf"
+  },
+  "Plain Craft Launcher 2/Controls/MyTextButton.vb": {
+    "han_stripped_sha256": "a79518b1ef24450f9d832585d8cc886f61014ae33b4af04cf91fbc55b413e864",
+    "full_sha256": "cc87a37dd89416cf114eb50c42eca0f0908283b6dcb84a866bac79118f9773f1",
+    "bom": true,
+    "newline": "lf"
+  },
+  "Plain Craft Launcher 2/Controls/MyVirtualizingElement.vb": {
+    "han_stripped_sha256": "261c91bbb6854538512a5aaf95b6f7723d10469776c87665f1b4f0cb4a46e0f2",
+    "full_sha256": "6c3faeddb3434c08bdff3ffa716c99459ff5c05aecbe1c9b12c6d3e5a1c88499",
+    "bom": true,
+    "newline": "lf"
+  },
+  "Plain Craft Launcher 2/FormMain.xaml": {
+    "han_stripped_sha256": "40dfb5fe416b4c57bf49833a75b637dd15576bf2700a2e9e1dcbe75158e41d63",
+    "full_sha256": "bbbaf7af7e6d8a1ad2c74b3d00693e964e837e10bfbbee46870648a1faba19ce",
+    "bom": true,
+    "newline": "lf"
+  },
+  "Plain Craft Launcher 2/FormMain.xaml.vb": {
+    "han_stripped_sha256": "7c14677566d5d105914d33bba728157df980b33345d2bc8ed307919f13cb1adc",
+    "full_sha256": "6197f21bc178d73100f6d34cb1d46de54db556f7d6792317411929180b4d4b60",
+    "bom": true,
+    "newline": "lf"
+  },
+  "Plain Craft Launcher 2/GlobalSuppressions.vb": {
+    "han_stripped_sha256": "678cb2ce85996780c36dd7f01f1061e6b351974fac82bfcdfe967d3393d7d00e",
+    "full_sha256": "afba34d2322f5038899167c8e8620b8f6cdfdd78c3bce177dff233417e26736d",
+    "bom": true,
+    "newline": "lf"
+  },
+  "Plain Craft Launcher 2/Modules/Base/ModAnimation.vb": {
+    "han_stripped_sha256": "7fe0b4eb552e76f05f89ad8387c538758038a94ff38889ea7fcd21518794b239",
+    "full_sha256": "e8ef56db8d77396123acc86aaac7743f7905d42620d7d384cc42913e417c056a",
+    "bom": true,
+    "newline": "lf"
+  },
+  "Plain Craft Launcher 2/Modules/Base/ModBase.vb": {
+    "han_stripped_sha256": "74cec6841f43d7462dac5b06f7b43cc46494d4d0950ff4b62070fca992441c6a",
+    "full_sha256": "b4ef2667b45e7c3cf7fb803eb68be0f30e764605461a18f5a229da99723a6fe1",
+    "bom": false,
+    "newline": "lf"
+  },
+  "Plain Craft Launcher 2/Modules/Base/ModLoader.vb": {
+    "han_stripped_sha256": "9226e7a0380e42e23211faf48baf5455648f685f85de6e4204eca3333430bc8a",
+    "full_sha256": "416fd26c06a2b2b1f87240719cc670ea87e05b8c66f330b9537e608df33f73c5",
+    "bom": true,
+    "newline": "lf"
+  },
+  "Plain Craft Launcher 2/Modules/Base/ModNet.vb": {
+    "han_stripped_sha256": "343e343791ece94565a66947b2fe708a7ae92a8b2e111706a01cffe8606a4513",
+    "full_sha256": "60f5cb4cc096c2464b24f2ef38c1f19766a61dad488584f798896e2f4f538df3",
+    "bom": true,
+    "newline": "lf"
+  },
+  "Plain Craft Launcher 2/Modules/Base/ModValidate.vb": {
+    "han_stripped_sha256": "5a0ab38fd0ba28e9506f31f389f84f422afe2410ca150011e7601f7edb400eec",
+    "full_sha256": "e5e9e165a2889f36efa8eac720597ec2ab9a6ea3a042f290fcf8afb1223afbb4",
+    "bom": true,
+    "newline": "lf"
+  },
+  "Plain Craft Launcher 2/Modules/Base/MyBitmap.vb": {
+    "han_stripped_sha256": "fb1e4d64df5d44ac0999c11b5e6c18e9029cf86fea3b5ecb041bd853d56cde8b",
+    "full_sha256": "3025f64cd6b5dc169f8407bb4a32e0722a4d9e486cc5950a95c6e7c497171760",
+    "bom": true,
+    "newline": "lf"
+  },
+  "Plain Craft Launcher 2/Modules/Base/PclLogger.vb": {
+    "han_stripped_sha256": "5577f86e3a52b6c7e52e6ae7fc9014be3014b41a6f76c491cb4619b11c61d801",
+    "full_sha256": "33192626cf768e303251ec5cf8748b51b505c529d19b1f941f0aa1a2a51b25c5",
+    "bom": true,
+    "newline": "lf"
+  },
+  "Plain Craft Launcher 2/Modules/Minecraft/ModCrash.vb": {
+    "han_stripped_sha256": "3010b17ad4609029ba31dc57dddacb32c8c51a1a7d2bf8a337bb0c007a9f9a78",
+    "full_sha256": "8aef5d083a14af801ba402b7dc597b8258da4f7e7f66fcec1447450f5b758aff",
+    "bom": true,
+    "newline": "lf"
+  },
+  "Plain Craft Launcher 2/Modules/Minecraft/ModDownload.vb": {
+    "han_stripped_sha256": "2d7713a5e5f525cb4da149761e88c6e221f543d5f6d44473b44f64065973698c",
+    "full_sha256": "8e3ebceefc81088c8355cecef3e7addea4f65b2ac34dd430e14a9bd68c2fbea8",
+    "bom": true,
+    "newline": "lf"
+  },
+  "Plain Craft Launcher 2/Modules/Minecraft/ModJava.vb": {
+    "han_stripped_sha256": "154584fb8e3f91f17a2b542c2b6f155e3799889454fe72463b4e45dc4b1e0ccd",
+    "full_sha256": "cc4076f63fd9c6e38f2bb5c2194737de627dca60b41a532d2a175260ee395035",
+    "bom": true,
+    "newline": "lf"
+  },
+  "Plain Craft Launcher 2/Modules/Minecraft/ModLaunch.vb": {
+    "han_stripped_sha256": "d14277ae98c01a481eea570cb6c47c516f71518f8cdee954361625ce958d6fec",
+    "full_sha256": "e8bd950581e9eb736173ba810a345aca7ddce5dbfe7ad2f4df933a03f9d01ffe",
+    "bom": true,
+    "newline": "lf"
+  },
+  "Plain Craft Launcher 2/Modules/Minecraft/ModMinecraft.vb": {
+    "han_stripped_sha256": "74a0efb90621908f58aaed5cee285f732a0c6bd264fcf82cbbbb732e17bb192d",
+    "full_sha256": "21fe09660b777604a4ba960d1efbed14870c3d991acc7b57706438db76bfe229",
+    "bom": true,
+    "newline": "lf"
+  },
+  "Plain Craft Launcher 2/Modules/Minecraft/ModModpack.vb": {
+    "han_stripped_sha256": "b7dee5f4cfed5af3c23ee3f0fea8f089f20ab3be2b6f72ff92e8af297269c4b2",
+    "full_sha256": "cfa00e7c7146c6a831bbb9a835c2b6feb04f53c069b839c7b09b1150dffee084",
+    "bom": true,
+    "newline": "lf"
+  },
+  "Plain Craft Launcher 2/Modules/Minecraft/ModWatcher.vb": {
+    "han_stripped_sha256": "1c276667d153bbf057d98639e1c53a0ec1770133bec86dd5edfefadaff4cc0f7",
+    "full_sha256": "91eaa2d127c5d7bcd0eef20bc8c18a8dafb39f195f48ba259ab6cdfca51c5723",
+    "bom": true,
+    "newline": "lf"
+  },
+  "Plain Craft Launcher 2/Modules/ModDevelop.vb": {
+    "han_stripped_sha256": "9e2022686d90c099ee60f23234c54473c6432ce39c15b08b5798ba172526ca83",
+    "full_sha256": "0dea1dca94fc97a412c85ea4d91391d1549979a48d4fb369cd9631757dfbacb6",
+    "bom": true,
+    "newline": "lf"
+  },
+  "Plain Craft Launcher 2/Modules/ModEvent.vb": {
+    "han_stripped_sha256": "cbc5f3e27eb213540c8c70f93ea4d769544d674641e81cf83b5c5c3ff88c8aec",
+    "full_sha256": "ca59d857ba7f83d47350e6bad123750917ced06b3785d529720f8933bb8259ad",
+    "bom": true,
+    "newline": "lf"
+  },
+  "Plain Craft Launcher 2/Modules/ModMain.vb": {
+    "han_stripped_sha256": "78de752cbb7a3dd6c11aa84db68a79e00fc02893f94947ed6e1fa267b4785237",
+    "full_sha256": "be7a1c04ed9dbc2091b1a33d83d9b4e5937fc6730e6c4deffd48e006960537c8",
+    "bom": true,
+    "newline": "lf"
+  },
+  "Plain Craft Launcher 2/Modules/ModMusic.vb": {
+    "han_stripped_sha256": "809fd034e9acdcdf0bda792e60f8b3042edacd3f2c11eb4bb209c1c5220b2328",
+    "full_sha256": "847584700d0bcda6a365dee953a3f4cbf0181af4eb5b3bc22317315d77b80963",
+    "bom": true,
+    "newline": "lf"
+  },
+  "Plain Craft Launcher 2/Modules/ModSecret.vb": {
+    "han_stripped_sha256": "1a772155d446d46eb916bb809da8aa183677d54f4aa4f218e18e18175561d9cc",
+    "full_sha256": "accdabeeab88bb275fc6421b90d9b0172dc03bb150b8a0e95a73afb3ec23aa81",
+    "bom": true,
+    "newline": "lf"
+  },
+  "Plain Craft Launcher 2/Modules/Resource/LocalResourceFile.vb": {
+    "han_stripped_sha256": "64744f104373aa92fdb24192b346fceb09d4a3b39d5d7d1dea9dbf07159417a0",
+    "full_sha256": "e30e8f4b4a5d6d42b5465b5f2c95ca45b41fe686a1c8f8ab0c26110d1625d660",
+    "bom": true,
+    "newline": "lf"
+  },
+  "Plain Craft Launcher 2/Modules/Resource/LocalResourceLoaders.vb": {
+    "han_stripped_sha256": "9e22d01fead0734053641390aa91ddbfe50068a784f4c9b40a91c355db6549dd",
+    "full_sha256": "91138d2861e500cae44c1d19b82824d81d1d44b25668b9a95e8d698486f31ab5",
+    "bom": true,
+    "newline": "lf"
+  },
+  "Plain Craft Launcher 2/Modules/Resource/ResourceProject.vb": {
+    "han_stripped_sha256": "54c59873eb7b78d121ac8c0f9e92bf78e05ccb7c3e2ad844036cd9e7cf9e4373",
+    "full_sha256": "f2fd4e3612a106f6cf7581215a5ffdf532835629b59beeb1b2e39e6a9670ee07",
+    "bom": true,
+    "newline": "lf"
+  },
+  "Plain Craft Launcher 2/Modules/Resource/ResourceSearcher.vb": {
+    "han_stripped_sha256": "86af85debb6b60e6a1b42ed9c5c0cbd17b55701d9c735212b155cddf32f8d640",
+    "full_sha256": "1fb6d151ef6a9025002ec9af852936f17a5d18c6528a05c2637dd2a351829a61",
+    "bom": true,
+    "newline": "lf"
+  },
+  "Plain Craft Launcher 2/Modules/Resource/ResourceVersion.vb": {
+    "han_stripped_sha256": "d7bc45f926ac0429daa48c8d451a0cc220d8555ff26e0de122e43dd4e8f13f86",
+    "full_sha256": "6f56bfc284dcf180c8ac87ed182d8f095bdcdc97a2b6740fb0d3e173e38ab3d8",
+    "bom": true,
+    "newline": "lf"
+  },
+  "Plain Craft Launcher 2/Modules/Resource/WikiEntry.vb": {
+    "han_stripped_sha256": "c5700f62228e13a773fbfc067bf40c3b3f6f8ca96a247c8a605619b1fa2c5add",
+    "full_sha256": "c2d5acaf13a466f292705b9fbb0aaddaffd9f0bf3e7b61a00c95d50d1e828bf2",
+    "bom": true,
+    "newline": "lf"
+  },
+  "Plain Craft Launcher 2/Modules/ThirdParty/DragHelper.vb": {
+    "han_stripped_sha256": "982efbd6cb319a7617859594f021b2a3b5c78f41085db43b7db7e3b3536b5bb6",
+    "full_sha256": "10c916bcd1bcf6e73f5d34d5095f11a10ce9beac95939fc1a555c3d864ec47fc",
+    "bom": true,
+    "newline": "lf"
+  },
+  "Plain Craft Launcher 2/My Project/AssemblyInfo.vb": {
+    "han_stripped_sha256": "84893fd6711cd0f4dc629a0eae9580ab9ef626a91df9dd24c4f630b42d6f5459",
+    "full_sha256": "1bd166d226daf78a3c95d19cdfe51721d6400261f0943feb62af372cab7496cb",
+    "bom": false,
+    "newline": "lf"
+  },
+  "Plain Craft Launcher 2/My Project/MyExtensions/MyWpfExtension.vb": {
+    "han_stripped_sha256": "91b72bf1d7f3a5c9ac44191c1715c6617856e63dd9b8d09e570214a2982d9d95",
+    "full_sha256": "52e784b5090f5939be5cde98c7e2fca7ac8f2bd062b2981669b18993b1e69fde",
+    "bom": true,
+    "newline": "lf"
+  },
+  "Plain Craft Launcher 2/My Project/Resources.Designer.vb": {
+    "han_stripped_sha256": "5d7d62e4c95cc741cfa71f027f0b5ea698523461e57f79dfdb27ca84b454b7f9",
+    "full_sha256": "d942a69c6fa5584aec4bdae0ba801da1af58179d2b914d41ff321e8ab0bb5b0a",
+    "bom": true,
+    "newline": "lf"
+  },
+  "Plain Craft Launcher 2/My Project/Settings.Designer.vb": {
+    "han_stripped_sha256": "4752a6913376e515d826dcb0b492ac3cbbac865ee86713517543b6ae7c401e21",
+    "full_sha256": "29f64003159398e43d4f805d00908c8e92e80e4b080a27f848100719fcb8460f",
+    "bom": true,
+    "newline": "lf"
+  },
+  "Plain Craft Launcher 2/Pages/PageDownload/ModDownloadLib.vb": {
+    "han_stripped_sha256": "ba75261c535551db796ff018b393357bc6ee886ac3c74e8e27a8dc6311753245",
+    "full_sha256": "4de34f302957c5fa3f0e47aebaeba0c8451a67311f3cecb1ed98ad9316ce61b0",
+    "bom": true,
+    "newline": "lf"
+  },
+  "Plain Craft Launcher 2/Pages/PageDownload/PageDownloadInstall.xaml": {
+    "han_stripped_sha256": "e82bd361a909d46913d71ed049f7cffcb9df575f0487f30311ec0f4e8651cea7",
+    "full_sha256": "e225d261d613fff760556aa104a5daa646b392c1cb577c138a7b0df92129c106",
+    "bom": true,
+    "newline": "lf"
+  },
+  "Plain Craft Launcher 2/Pages/PageDownload/PageDownloadInstall.xaml.vb": {
+    "han_stripped_sha256": "50c6e8e97b212d5ff641513f8da1a04925dddc99a01f2ea6253dda2d2c8ab3c7",
+    "full_sha256": "a5961538c84e542aeef7efdeaa604abb36c9bc52b66f89daf538934515dc3468",
+    "bom": true,
+    "newline": "lf"
+  },
+  "Plain Craft Launcher 2/Pages/PageDownload/PageDownloadLeft.xaml": {
+    "han_stripped_sha256": "9e0d7d0c3c5b6b2ebbd58a247aa73e7b06618d19e264c3ccdf3c4ae2c9d47244",
+    "full_sha256": "51a7a952880b34eff5769c5db89a7e96f28b5e85fcb8b30812164e34d1369114",
+    "bom": true,
+    "newline": "lf"
+  },
+  "Plain Craft Launcher 2/Pages/PageDownload/PageDownloadLeft.xaml.vb": {
+    "han_stripped_sha256": "41d06b38c584ef55aa40cfc9405af29df5308da4b49fd33b937915e8e683ed2b",
+    "full_sha256": "94356f0aec2ac859999694af0bafbc32519afd9383b658e999f3b4245ffbb849",
+    "bom": true,
+    "newline": "lf"
+  },
+  "Plain Craft Launcher 2/Pages/PageDownload/Resource/MyResourceItem.xaml": {
+    "han_stripped_sha256": "4c7b01982445ba7bd07221c1892a5d53c142fb1c69341a4d9978bae6977d94f7",
+    "full_sha256": "624cfa58ae5d1ad143607aae21f1432ebd82e06a808bc3f87d782093a4486d0b",
+    "bom": true,
+    "newline": "lf"
+  },
+  "Plain Craft Launcher 2/Pages/PageDownload/Resource/MyResourceItem.xaml.vb": {
+    "han_stripped_sha256": "ef2efa21c2f23d2b807a9ae80ccd47d136922c08937ddfac2f9b5ac2d9be5a57",
+    "full_sha256": "4334cb6fd6d8cf305fba85ee0a3bcea08500172f7cc998c633a5ca1196ac739c",
+    "bom": true,
+    "newline": "lf"
+  },
+  "Plain Craft Launcher 2/Pages/PageDownload/Resource/PageDownloadCompDetail.xaml": {
+    "han_stripped_sha256": "b120611f0ebcdcb5b7d7942c61cac30f74791f34e58065b5b2fea673e279048f",
+    "full_sha256": "ac1c7ad3588e65553219a3de34d1f2a288bb8ddc73421f872ca8f4cf5e4aca9d",
+    "bom": true,
+    "newline": "lf"
+  },
+  "Plain Craft Launcher 2/Pages/PageDownload/Resource/PageDownloadCompDetail.xaml.vb": {
+    "han_stripped_sha256": "ba306f07bf29d5842e05f1eb41eed5a422ca116bd0684dca217fd43ab0dd41eb",
+    "full_sha256": "389112a4b028cdf961b9ce0897f021348231f3cd2838ec2de37523370a758e41",
+    "bom": true,
+    "newline": "lf"
+  },
+  "Plain Craft Launcher 2/Pages/PageDownload/Resource/PageDownloadDataPack.xaml": {
+    "han_stripped_sha256": "1c5294df859896e1ddc13f945d1ee9a2f7d946560adc9a4c04c8923f4a91cb64",
+    "full_sha256": "4334e7b0cd58e9ba91d1fa8f91872f0bd64deee4d3803332cf5f5d5bba3f99e6",
+    "bom": true,
+    "newline": "lf"
+  },
+  "Plain Craft Launcher 2/Pages/PageDownload/Resource/PageDownloadDataPack.xaml.vb": {
+    "han_stripped_sha256": "18268791007cce0496882eb351fc0d7db8bf7f1ee322f6cebfa54b894755577d",
+    "full_sha256": "3363b6004372cc0195fece47648155442a02d7e5fcf63a2c294b6baf0fe7e7cb",
+    "bom": true,
+    "newline": "lf"
+  },
+  "Plain Craft Launcher 2/Pages/PageDownload/Resource/PageDownloadMod.xaml": {
+    "han_stripped_sha256": "6db876ce56aa7077b0993d464048307f23bf29a70a1dd36da85488383c675096",
+    "full_sha256": "b3fc51a31457cc45c2506d51f0b7dfc8cd071563fdbca15bd13ab51164141fbf",
+    "bom": true,
+    "newline": "lf"
+  },
+  "Plain Craft Launcher 2/Pages/PageDownload/Resource/PageDownloadMod.xaml.vb": {
+    "han_stripped_sha256": "07b0d4ce9fa93e33326e68771847aca79b1ce22c7efca7545d685a8436aa9a2b",
+    "full_sha256": "8133e10d92c8dd0a7efcd4f41382a3cbbaee02ff457b3c7006865a5cfd3dd00f",
+    "bom": true,
+    "newline": "lf"
+  },
+  "Plain Craft Launcher 2/Pages/PageDownload/Resource/PageDownloadPack.xaml": {
+    "han_stripped_sha256": "5250dcfc2f1a374770e88764be38d907e7300b4ff9eefdd27c715d8e95e1a3ee",
+    "full_sha256": "7349105df86081176abe51a259d211beb94b5413f3b5bb85ba88944c51a1b085",
+    "bom": true,
+    "newline": "lf"
+  },
+  "Plain Craft Launcher 2/Pages/PageDownload/Resource/PageDownloadPack.xaml.vb": {
+    "han_stripped_sha256": "cff53a741f0b10cd93f12cd5b3f611cd5ced25031de51e1f7705e9445b7c3599",
+    "full_sha256": "29d9462c152b594f8c36193ed4661b6f6ec9ceda8209966fcb94554ceda8913a",
+    "bom": true,
+    "newline": "lf"
+  },
+  "Plain Craft Launcher 2/Pages/PageDownload/Resource/PageDownloadResourcePack.xaml": {
+    "han_stripped_sha256": "4f5e622b24ca2f991efed381d44ce1ced276b2b4dc78565dc1806b9a388596b9",
+    "full_sha256": "d7815ac820c8eb4e7baad737109f8e5032d56a1688715e5183874d63681cc9c9",
+    "bom": true,
+    "newline": "lf"
+  },
+  "Plain Craft Launcher 2/Pages/PageDownload/Resource/PageDownloadResourcePack.xaml.vb": {
+    "han_stripped_sha256": "30e780d19ebdaa3cd804f0508d9c66b8de54cb24fce73daa9f6dc5b0a28c10b2",
+    "full_sha256": "db6c6e809f21730709ddd2b86318ffabcce9c4948138b21f96724d947f5f8804",
+    "bom": true,
+    "newline": "lf"
+  },
+  "Plain Craft Launcher 2/Pages/PageDownload/Resource/PageDownloadShader.xaml": {
+    "han_stripped_sha256": "fa5a127098a26e92c281b030f67e77c027f1cf2f4b4b8b9a06520ee82162ca82",
+    "full_sha256": "4f845c1d8663cfdfd2c9f8a6f72537c1cfdc46758b3c30a071d10d6903adc48d",
+    "bom": true,
+    "newline": "lf"
+  },
+  "Plain Craft Launcher 2/Pages/PageDownload/Resource/PageDownloadShader.xaml.vb": {
+    "han_stripped_sha256": "92fde83581608b740d6de88647411fb3c33898c3ee7845ea687c7078c2eec93a",
+    "full_sha256": "a2000c1c5b6a8af086dd3ac90a557da7a0748dd40255119d277ac14cae3a5eed",
+    "bom": true,
+    "newline": "lf"
+  },
+  "Plain Craft Launcher 2/Pages/PageDownload/Resource/PageResource.xaml": {
+    "han_stripped_sha256": "a8ef259790876b7353896d8a857c4cbf683694725cea0a00a25444f937b5f9db",
+    "full_sha256": "78f945b445c3f4457d24b14659cb4a24ff2fc86b0de66247026cf2a1ab0ee9e6",
+    "bom": true,
+    "newline": "lf"
+  },
+  "Plain Craft Launcher 2/Pages/PageDownload/Resource/PageResource.xaml.vb": {
+    "han_stripped_sha256": "c371406528bf8380d1bc78f512035f45772a8f6ef7961ff1ac227ed76e7cccd4",
+    "full_sha256": "de0501a1669c02bafd0c20b77c41378a9328fe186cc07a65161b6a1e313d51de",
+    "bom": true,
+    "newline": "lf"
+  },
+  "Plain Craft Launcher 2/Pages/PageInstance/MyLocalModItem.xaml": {
+    "han_stripped_sha256": "7d9de58e0dd3080fcf6659930abbb124ecd3e284f7c4f133468f0e01ab14a1ff",
+    "full_sha256": "6a156716e71be1b0177eaa742336555495f004dd457589d21feda4f8cb8ec324",
+    "bom": true,
+    "newline": "lf"
+  },
+  "Plain Craft Launcher 2/Pages/PageInstance/MyLocalModItem.xaml.vb": {
+    "han_stripped_sha256": "f1858fe76d4770895d6715681110eb2ea39542881802aedbf0b26f410f6f0cd2",
+    "full_sha256": "9e12c1c3ae64bdb9767146f6dc9451417ab7e45cb404c687e4dc93b8924e3e13",
+    "bom": true,
+    "newline": "lf"
+  },
+  "Plain Craft Launcher 2/Pages/PageInstance/PageInstanceExport.xaml": {
+    "han_stripped_sha256": "2c2b8f45457ae51755676ab8ecce8f723243cf6c9b89513fac1f68f2b7ba8682",
+    "full_sha256": "398f98be8b91f6ec80f9d43a3b6697aacad622c131cc24721f585cea6f9ca604",
+    "bom": true,
+    "newline": "lf"
+  },
+  "Plain Craft Launcher 2/Pages/PageInstance/PageInstanceExport.xaml.vb": {
+    "han_stripped_sha256": "cb40d1afa0c669c0d8983d9bd666072caf3d12a2e740d6fa548cf6db609226ad",
+    "full_sha256": "b3ee48ac0c1866f58ccc0c0758eabf94798390ffca33558f4f1d5f40ddc1231e",
+    "bom": true,
+    "newline": "lf"
+  },
+  "Plain Craft Launcher 2/Pages/PageInstance/PageInstanceLeft.xaml": {
+    "han_stripped_sha256": "e3719ed7f29b2f0bb787fd26ad9095f45c431bd8428cc09b669ba690b87914d1",
+    "full_sha256": "50b6234a30abf0417a97158ad91afccb937241f10c22c888b4e500d1de4dfaac",
+    "bom": true,
+    "newline": "lf"
+  },
+  "Plain Craft Launcher 2/Pages/PageInstance/PageInstanceLeft.xaml.vb": {
+    "han_stripped_sha256": "d4aec642e75b4bb9e19f298e6a7463fc074c76bc20ed18971726bc7bbf2b753e",
+    "full_sha256": "3f56830bea1bc6682cfd3e1df10c6c708398d32ad7ebe57733437ea60be6383a",
+    "bom": true,
+    "newline": "lf"
+  },
+  "Plain Craft Launcher 2/Pages/PageInstance/PageInstanceMod.xaml": {
+    "han_stripped_sha256": "b11b4660f000c2960658276fdb940df9a09b150f5a8d7739770ce557018ba96d",
+    "full_sha256": "57d11d2eec1c0b6613ae6734d28a10ac4d716ce5dbdfb5ed781cb9f3c320da76",
+    "bom": true,
+    "newline": "lf"
+  },
+  "Plain Craft Launcher 2/Pages/PageInstance/PageInstanceMod.xaml.vb": {
+    "han_stripped_sha256": "3d1022c0953597221bea40cfa924ef8b7530c6aa6584f8540da98f64795165e6",
+    "full_sha256": "7b5523921a226c1423fe3cb7fdb9b3d24535e09f21b5a3ecd9709115eb7c5825",
+    "bom": true,
+    "newline": "lf"
+  },
+  "Plain Craft Launcher 2/Pages/PageInstance/PageInstanceModDisabled.xaml": {
+    "han_stripped_sha256": "f4d1a47d8c76a14c022af954a9677c7e27f10e8b967152532c490c990afd1821",
+    "full_sha256": "7096c7c38fa298838db358096a601824a33e8fefae15d7dac5f8ec35d7414216",
+    "bom": true,
+    "newline": "lf"
+  },
+  "Plain Craft Launcher 2/Pages/PageInstance/PageInstanceModDisabled.xaml.vb": {
+    "han_stripped_sha256": "311e6e32646cb34b628b6ae083bb2209b34f094da8d7b880cc77f42d100b0a71",
+    "full_sha256": "f0d28e81f5940579a97f2f84e83d57c7f863d97d6364bf239bd91cbe18fd8e5c",
+    "bom": true,
+    "newline": "lf"
+  },
+  "Plain Craft Launcher 2/Pages/PageInstance/PageInstanceOverall.xaml": {
+    "han_stripped_sha256": "e866159e21fc6d8bbe6508ace97622a1d15b8a92b5518e5a74dc8be6261e0105",
+    "full_sha256": "f3a72f014c9658afdb01479679cb483f3f20f416e2642571f572629596d63a94",
+    "bom": true,
+    "newline": "lf"
+  },
+  "Plain Craft Launcher 2/Pages/PageInstance/PageInstanceOverall.xaml.vb": {
+    "han_stripped_sha256": "d481c06c1148ea9a758a88d6e485619b2e91fa40e576c2f7e4ef78e3a4013241",
+    "full_sha256": "f37de4922025ca15f3a47ca7c1a761476437d5f57c4a16d76ce92c4d58a38171",
+    "bom": true,
+    "newline": "lf"
+  },
+  "Plain Craft Launcher 2/Pages/PageInstance/PageInstanceSetup.xaml": {
+    "han_stripped_sha256": "fa55449a74868a48c9719002cb3f44e08a579e792eca0446cca639953981a052",
+    "full_sha256": "cf9e39bab2eccdbfa56e0af75431e1431dbedcfcf2d9384ac44b57613bd91c14",
+    "bom": true,
+    "newline": "lf"
+  },
+  "Plain Craft Launcher 2/Pages/PageInstance/PageInstanceSetup.xaml.vb": {
+    "han_stripped_sha256": "c81fc435fe47ea1273a2e806c8b723160804e242c07a7eba46ed5410d7ee95e1",
+    "full_sha256": "110e41533fdf8382cf5139bd091076937655d0984b3a6867dc1797a992cc51dd",
+    "bom": true,
+    "newline": "lf"
+  },
+  "Plain Craft Launcher 2/Pages/PageLaunch/MyMsgLogin.xaml": {
+    "han_stripped_sha256": "a66ea82a699d691bc5b6cf6a7cab20a0ba589c812c20d71df754eb6cbe1617f5",
+    "full_sha256": "87bb7cd8551e3b5ec7b26879fd6b1ebf9e8b20674dbbd3712df087f44bad6eab",
+    "bom": true,
+    "newline": "lf"
+  },
+  "Plain Craft Launcher 2/Pages/PageLaunch/MyMsgLogin.xaml.vb": {
+    "han_stripped_sha256": "548f2c95f5060115f7445f57cc9537490c7d5bf86bb90cd53be979195cad5d2d",
+    "full_sha256": "be0d67e3a8513103394efea0e00ea7bdacee13903c578277612329cbd544064a",
+    "bom": true,
+    "newline": "lf"
+  },
+  "Plain Craft Launcher 2/Pages/PageLaunch/MySkin.xaml": {
+    "han_stripped_sha256": "a2e234cb53e031282aca542516f6277798a8bc5b34a6629a71d8f4254c32d320",
+    "full_sha256": "6742e9c391eee77c06c4c0a0fd0bda7f471d603715f658652681dfb25181657d",
+    "bom": true,
+    "newline": "lf"
+  },
+  "Plain Craft Launcher 2/Pages/PageLaunch/MySkin.xaml.vb": {
+    "han_stripped_sha256": "aa1b61700eda6d5b9a0f5ee0a77646c5f953613d444d9a56a9b46411c6c29198",
+    "full_sha256": "a2c206525c3c16598b609a8c8c24ecb100716d2659f4bacb4f6117f487dbc39b",
+    "bom": true,
+    "newline": "lf"
+  },
+  "Plain Craft Launcher 2/Pages/PageLaunch/PageLaunchLeft.xaml": {
+    "han_stripped_sha256": "9f7c9a33852df0761d678f8bfcd2db1b3c9a5ae5870e6d9d7507ee5bfdd239f7",
+    "full_sha256": "75a68119748daf9a965ba7ff6597779f815c2ebe76153d73bf66b1ba2ae377f0",
+    "bom": true,
+    "newline": "lf"
+  },
+  "Plain Craft Launcher 2/Pages/PageLaunch/PageLaunchLeft.xaml.vb": {
+    "han_stripped_sha256": "ac9cc6f6781d1709ddaf8c9d796ef586f4cc9e5ed54f277fb27f6ba371c88159",
+    "full_sha256": "192ad8c02988e78206b63c1d2801490230f1c6a4059dc84512e5bf9751cefd12",
+    "bom": true,
+    "newline": "lf"
+  },
+  "Plain Craft Launcher 2/Pages/PageLaunch/PageLaunchRight.xaml": {
+    "han_stripped_sha256": "d6f34f5284b66cf8b336be5e72c94bed0e0f8e238fb9989c8b4ee692309cf771",
+    "full_sha256": "2fdb3640dca5d1b153a17cf67663280233aaa1f8b0b1a8351f8bbc4d445e89d7",
+    "bom": true,
+    "newline": "lf"
+  },
+  "Plain Craft Launcher 2/Pages/PageLaunch/PageLaunchRight.xaml.vb": {
+    "han_stripped_sha256": "820fcbdce3fdfda912dc9087f00250964b42ceb121ad1ce9236cdf72c763a595",
+    "full_sha256": "5097bcf510642d1cc7cf977d2a1234046091ac7ed00d4335884a8d4ae1083cce",
+    "bom": true,
+    "newline": "lf"
+  },
+  "Plain Craft Launcher 2/Pages/PageLaunch/PageLoginAuth.xaml": {
+    "han_stripped_sha256": "f21ef6ea578f5ae46c7cfb33d0f88daa7e04d52418bdee86a15293ca52bf7363",
+    "full_sha256": "6b05bc3c26f213174f2e929210d8cb0dbc554eb44a2bb7eab234d5a90ff9fcaf",
+    "bom": true,
+    "newline": "lf"
+  },
+  "Plain Craft Launcher 2/Pages/PageLaunch/PageLoginAuth.xaml.vb": {
+    "han_stripped_sha256": "f5fecdc272348ddd19bd34218d3bff20cdbfcc492db1c2dbb038f033f7057ab2",
+    "full_sha256": "02217069c3c6dacb20e2f69314f5e2c7ac0d084e89b9a3d3a3ea471377df5860",
+    "bom": true,
+    "newline": "lf"
+  },
+  "Plain Craft Launcher 2/Pages/PageLaunch/PageLoginAuthSkin.xaml": {
+    "han_stripped_sha256": "4df423cfbe91f229e9085574b30261b4a6d2af727711c143e930da8cc2ab719c",
+    "full_sha256": "920b33480bd7ff2286c2be4eb89d096120d6cf7c4c8f7833b233c575c07d0d31",
+    "bom": true,
+    "newline": "lf"
+  },
+  "Plain Craft Launcher 2/Pages/PageLaunch/PageLoginAuthSkin.xaml.vb": {
+    "han_stripped_sha256": "8d42aecc7cbdae4e7736ba31c309727ca88a2782d4091741e1998f8e35f514d8",
+    "full_sha256": "085d70eea2a4147b138390510d25518fa000c9424da71dcd4832fbe54652d547",
+    "bom": true,
+    "newline": "lf"
+  },
+  "Plain Craft Launcher 2/Pages/PageLaunch/PageLoginLegacy.xaml": {
+    "han_stripped_sha256": "50fd20e71e964b3eb7ee5b8a424fe1bac7ef12fe22ddc2aebae82d5b3a169366",
+    "full_sha256": "3eb4ae0c42a1afcd5153c72c340395599c968676fa2fde888ae02b540665ecdf",
+    "bom": true,
+    "newline": "lf"
+  },
+  "Plain Craft Launcher 2/Pages/PageLaunch/PageLoginLegacy.xaml.vb": {
+    "han_stripped_sha256": "085d3035d2e0cfe8a79c4fc22d24a993ef7cb3e5b8c10856f293da33b65b1269",
+    "full_sha256": "0f6547fdfde1728f3457da95da3fd21cd28c8aa7a4b0a5e7fef4849801a5c041",
+    "bom": true,
+    "newline": "lf"
+  },
+  "Plain Craft Launcher 2/Pages/PageLaunch/PageLoginMs.xaml": {
+    "han_stripped_sha256": "22ccaf173cee78c55830d38023b86b6e412b8939d02cddf6013cb22b7acd6455",
+    "full_sha256": "721dd1bbabe3430ff8046c7027cfadb7db985aa71d2d13a8de09eff40a233e7b",
+    "bom": true,
+    "newline": "lf"
+  },
+  "Plain Craft Launcher 2/Pages/PageLaunch/PageLoginMs.xaml.vb": {
+    "han_stripped_sha256": "cef4d138e6664eb8d30d4133496342bad408c7664edc37296252850b0dbcc060",
+    "full_sha256": "26359011c485e6c46059d8ef97fb81347177021f15eab3c779a0383898379a5c",
+    "bom": true,
+    "newline": "lf"
+  },
+  "Plain Craft Launcher 2/Pages/PageLaunch/PageLoginMsSkin.xaml": {
+    "han_stripped_sha256": "a4bfd39b9aac8ebb6aa03d51fdd59229e44e64e8e6277df5c277e103265730ac",
+    "full_sha256": "a27d6d97aaebf60803934254e65fbe4882ba6f75ff3ffd03835989b1bb78a9da",
+    "bom": true,
+    "newline": "lf"
+  },
+  "Plain Craft Launcher 2/Pages/PageLaunch/PageLoginMsSkin.xaml.vb": {
+    "han_stripped_sha256": "544332e724aafdac3951c4f145e71b6d8ec33843a4bc9cd62ba7e2cadd136837",
+    "full_sha256": "116fe8e00ce702334c7dd06bf3245e6bc9f84294dda2ad5a7094eecf43851892",
+    "bom": true,
+    "newline": "lf"
+  },
+  "Plain Craft Launcher 2/Pages/PageLaunch/PageLoginNide.xaml": {
+    "han_stripped_sha256": "e7953dc910f4dc82f79a861b69e5e80dc370849dc6de1c4d2094724493642ad6",
+    "full_sha256": "9d6b2d9866445c3352d5675f93b05d6c3e0af8fcab1825aca6e6ee8e94bc03a0",
+    "bom": true,
+    "newline": "lf"
+  },
+  "Plain Craft Launcher 2/Pages/PageLaunch/PageLoginNide.xaml.vb": {
+    "han_stripped_sha256": "4f10aa7b32c8548e2af1ecf5ac59a68350d84888cff1a0b191f66afcab8d5d60",
+    "full_sha256": "87a1483a8a387e1bb8fe0f90123f13c17854f98328fabcf29bc4e344c8c1e93d",
+    "bom": true,
+    "newline": "lf"
+  },
+  "Plain Craft Launcher 2/Pages/PageLaunch/PageLoginNideSkin.xaml": {
+    "han_stripped_sha256": "808d33976eec1bb11a2e934e0838a4f6fabffec19dcdfb55de570a95f1e078ca",
+    "full_sha256": "fdc15acd20eadfaf41f133fc697f0a9ec781929a260a4a9b84cca708fd2fef0d",
+    "bom": true,
+    "newline": "lf"
+  },
+  "Plain Craft Launcher 2/Pages/PageLaunch/PageLoginNideSkin.xaml.vb": {
+    "han_stripped_sha256": "edaf91e692dda0b999bfe7af84555818463d9341212a32947735faa6980f4241",
+    "full_sha256": "0d5102b7cd8f105f7f55b162c2c8fc67051337086a98a18cc72b6ae43a1353c2",
+    "bom": true,
+    "newline": "lf"
+  },
+  "Plain Craft Launcher 2/Pages/PageLink/PageLinkMain.xaml": {
+    "han_stripped_sha256": "fc52574f409fcb2774306f670f3c0961a4c0f6a8d36a3a33b645551fa1ff3e4e",
+    "full_sha256": "182a3f16215a5406ff5b69b9c1d83ca601901d7b53455dae8d911e53bd4e800a",
+    "bom": true,
+    "newline": "lf"
+  },
+  "Plain Craft Launcher 2/Pages/PageLink/PageLinkMain.xaml.vb": {
+    "han_stripped_sha256": "6910607f4a985767b50dc9fa1a09ef07054e78191dda2176fd349a2eafc0ba47",
+    "full_sha256": "ac6c2ae842e20d13fde6dfbad187100b89bca7bd938a111bd5dfa8f185632b49",
+    "bom": true,
+    "newline": "lf"
+  },
+  "Plain Craft Launcher 2/Pages/PageOther/PageOtherAbout.xaml": {
+    "han_stripped_sha256": "ac085c3edfc6a17477106be34d61e5512e202f7a190c385dd477928391f96546",
+    "full_sha256": "53f5ceee3f674e5c92731504b98995b6f633be5fa52656253b2d8112f036bbda",
+    "bom": false,
+    "newline": "crlf"
+  },
+  "Plain Craft Launcher 2/Pages/PageOther/PageOtherAbout.xaml.vb": {
+    "han_stripped_sha256": "6767b7cae35371038b738e7c43487ad0d086e34baa7e61f6a97f2854da328953",
+    "full_sha256": "1ddf1e1283e97bcdb091d8edaeb6a3776d8fa4b5e3ff168a207960f031eeedf1",
+    "bom": true,
+    "newline": "lf"
+  },
+  "Plain Craft Launcher 2/Pages/PageOther/PageOtherHelp.xaml": {
+    "han_stripped_sha256": "4bb68668d5dcf6c9fd48806d1c4668bdb8fe31692e123dc658775741e2b797fc",
+    "full_sha256": "81cb13193e64ad8e2ed1a2d0f97b02d7fe1571a00dd9784eddf8fee22639a376",
+    "bom": true,
+    "newline": "lf"
+  },
+  "Plain Craft Launcher 2/Pages/PageOther/PageOtherHelp.xaml.vb": {
+    "han_stripped_sha256": "973c4432c3174b195d3587b175277501682799c447263176edecd1cef01b4ae9",
+    "full_sha256": "357e4438e2cb01b0bbe535c79eac55cdcfdc053c95c3720b0ccfab0517c087c5",
+    "bom": true,
+    "newline": "lf"
+  },
+  "Plain Craft Launcher 2/Pages/PageOther/PageOtherHelpDetail.xaml": {
+    "han_stripped_sha256": "7b5fb8dad65610330bc6515132bb68ba7eaae1de41b684adb1208fb25fe03247",
+    "full_sha256": "e10247ded5f79c82f1b67d9732d73b9f1002c6c297e574166b14dc56c22a75f5",
+    "bom": true,
+    "newline": "lf"
+  },
+  "Plain Craft Launcher 2/Pages/PageOther/PageOtherHelpDetail.xaml.vb": {
+    "han_stripped_sha256": "617263a85cfe26b22cc40c8bd1090bfa0fb4da54857ef9af8cdc94c164db01db",
+    "full_sha256": "a8c33ba7732e6bd6ad92d258d19edf308044dc77141035a744fb9a68ab789bba",
+    "bom": true,
+    "newline": "lf"
+  },
+  "Plain Craft Launcher 2/Pages/PageOther/PageOtherLeft.xaml": {
+    "han_stripped_sha256": "998aa713486de44cfa69b4f816947070b01d09e50e27373b2e566883558fd598",
+    "full_sha256": "49982ce053c62efe9c1e42fe54444e5e3a5d78544b939f8de01ae8dedb16d49c",
+    "bom": true,
+    "newline": "lf"
+  },
+  "Plain Craft Launcher 2/Pages/PageOther/PageOtherLeft.xaml.vb": {
+    "han_stripped_sha256": "f5b71c2e9d66287938f72960bded5f51bcdb1d5e3cb9e6eb55b2d32d3db78df5",
+    "full_sha256": "fed1427c5d2139ad37b6b6bd6eab9247401bbe9e3069a59106318e36931dd991",
+    "bom": true,
+    "newline": "lf"
+  },
+  "Plain Craft Launcher 2/Pages/PageOther/PageOtherTest.xaml": {
+    "han_stripped_sha256": "19a80a294d42b9e33ea8f7513c25574174c67b65b4ef3221de9a59292ff8c637",
+    "full_sha256": "67e786ccb9d5e8c584f9b2e652fb28d0725ef11e95202046b314195e306d915e",
+    "bom": true,
+    "newline": "lf"
+  },
+  "Plain Craft Launcher 2/Pages/PageOther/PageOtherTest.xaml.vb": {
+    "han_stripped_sha256": "048e5db5b5441c88597b29bbe8e73e0b2646f78104f4619fea954538f7dca6b3",
+    "full_sha256": "14c4c55c3897eb735ca41f6a7f7aaac7e92ececc3383eea9685e187acc275efe",
+    "bom": true,
+    "newline": "lf"
+  },
+  "Plain Craft Launcher 2/Pages/PageSelectLeft.xaml": {
+    "han_stripped_sha256": "41e1827f86e4bf821d886534f225110c4b20abeda075a5c6aa06107c33a17231",
+    "full_sha256": "c7ef200babe1adbb701732b68b26ecad892c83b5e9fd33ea941bc9499b51cda1",
+    "bom": true,
+    "newline": "lf"
+  },
+  "Plain Craft Launcher 2/Pages/PageSelectLeft.xaml.vb": {
+    "han_stripped_sha256": "1bfb22070311cb2f88f1a2973c649ee3a9ef42119e99f4578aef357672872ec8",
+    "full_sha256": "ec36c0b5097b9257e26745af69f1cec93af987f8378bec957e112c2a814ccca5",
+    "bom": true,
+    "newline": "lf"
+  },
+  "Plain Craft Launcher 2/Pages/PageSelectRight.xaml": {
+    "han_stripped_sha256": "6cd94768a35f875bf608a695bd42b826b6a6ad6c44a2b1fae9025380cad3fec7",
+    "full_sha256": "e4f2b64a5eb9109258aeddd6d71683ab4e74a6a02d2e55fbbf9660c773d29c53",
+    "bom": true,
+    "newline": "lf"
+  },
+  "Plain Craft Launcher 2/Pages/PageSelectRight.xaml.vb": {
+    "han_stripped_sha256": "d760a6f1bcd80ec85b341e932930e610cf68938e1aba75bfdef069e09e21a95b",
+    "full_sha256": "83d798594d24c80d72e18d2cfb2c8e63eafb96847418153de938691bc53231b0",
+    "bom": true,
+    "newline": "lf"
+  },
+  "Plain Craft Launcher 2/Pages/PageSetup/PageSetupLaunch.xaml": {
+    "han_stripped_sha256": "15bf6dfc2065bb6ce94e2c596ce1da82f48d8a599e33c784c58f5b37b8c2c1aa",
+    "full_sha256": "d2555385e985d9600c757e0fc73466ab07f06df3d84f88445785c41310c3de12",
+    "bom": true,
+    "newline": "lf"
+  },
+  "Plain Craft Launcher 2/Pages/PageSetup/PageSetupLaunch.xaml.vb": {
+    "han_stripped_sha256": "023eba8073febf19abb6c70a459e3750c23cdc39dc9078d5bbf4aefc6cd77701",
+    "full_sha256": "60bbbbf7c9b8cd1582c32ead19dc1028a4d5280505173a5d680db818f10aed98",
+    "bom": true,
+    "newline": "lf"
+  },
+  "Plain Craft Launcher 2/Pages/PageSetup/PageSetupLeft.xaml": {
+    "han_stripped_sha256": "60c91339baed77197da3f5f0c0574070551b040d3baf1c971f8c28d23c381261",
+    "full_sha256": "9c7eb8d9650a924f7cc5f42c22d3fe6b1d56402cd0f0cf715f7bf60d3a1c5949",
+    "bom": true,
+    "newline": "lf"
+  },
+  "Plain Craft Launcher 2/Pages/PageSetup/PageSetupLeft.xaml.vb": {
+    "han_stripped_sha256": "009d05c602029e5cfbf302ae7f85bacd917e97809e006ff7ccdfee4e08675d87",
+    "full_sha256": "bd9473794aeac8dc2b0f0f32254c0503567a670a06ecbcb661f47a0a487626be",
+    "bom": true,
+    "newline": "lf"
+  },
+  "Plain Craft Launcher 2/Pages/PageSetup/PageSetupLink.xaml": {
+    "han_stripped_sha256": "a57c6711887142c72326f09aca7eb7e6a5aa3d3b5e3b0309009866c306be6d78",
+    "full_sha256": "0954f9d06240397199a8218cf1673dc004334fb346c7b10265544bc7eb27e40d",
+    "bom": true,
+    "newline": "lf"
+  },
+  "Plain Craft Launcher 2/Pages/PageSetup/PageSetupLink.xaml.vb": {
+    "han_stripped_sha256": "b04a3aaa7200bd8557aa60d48d1d6e83a057b4ec276ec72d856d888d00d35a3f",
+    "full_sha256": "f577033206d4a8064bf9ae0f89d9d3eceb0588bc0f73c1ca0de53d074dda1108",
+    "bom": true,
+    "newline": "lf"
+  },
+  "Plain Craft Launcher 2/Pages/PageSetup/PageSetupSystem.xaml": {
+    "han_stripped_sha256": "84a48c16d5c744b277a3d39b144f2305fd1e928412b15bbecf1f359164c47342",
+    "full_sha256": "9f982435265f0cf875b4af4118aa27de3d5e7a3ffa229a25fa578867e4e38688",
+    "bom": true,
+    "newline": "lf"
+  },
+  "Plain Craft Launcher 2/Pages/PageSetup/PageSetupSystem.xaml.vb": {
+    "han_stripped_sha256": "6136437534197df7f39896160609f290c939354ea4dedca31769d09140bedaa1",
+    "full_sha256": "e77eb5c0193fab08947a8f26a7b9ae8df75b67b944be43bef177691105a880a5",
+    "bom": true,
+    "newline": "lf"
+  },
+  "Plain Craft Launcher 2/Pages/PageSetup/PageSetupUI.xaml": {
+    "han_stripped_sha256": "0922f017f6e27a7ac714ae2417d715d49c926c05992d766effa4a15667198803",
+    "full_sha256": "62b29f9bceb6216f48507b2e3903da6fb59c061e249636e4c6ce7404f973ab09",
+    "bom": true,
+    "newline": "lf"
+  },
+  "Plain Craft Launcher 2/Pages/PageSetup/PageSetupUI.xaml.vb": {
+    "han_stripped_sha256": "d172158facf67ceebe3db9393f7d85fe62f4dcda7bb6b3671faee3dd145e347a",
+    "full_sha256": "b57b96d1e7ccb6437d24ed919c78376477b53c528c04cfac6cd96782b44d3ad6",
+    "bom": true,
+    "newline": "lf"
+  },
+  "Plain Craft Launcher 2/Pages/PageSetup/Settings.vb": {
+    "han_stripped_sha256": "ba5642594290919e14e80b98fd59598c75f5914e24a0b5a80dfc56b6dde6f887",
+    "full_sha256": "2027bbbaeb5fad8bf282bc7b726b326cadaedfee11abb3530d366563ee5353c1",
+    "bom": true,
+    "newline": "lf"
+  },
+  "Plain Craft Launcher 2/Pages/PageSetup/SettingService.vb": {
+    "han_stripped_sha256": "a793c482997b9422ad1e5581fe8bc3b36e199a0d6d2aa872e5cd9e32483d5ab5",
+    "full_sha256": "f6e8859ab4f26ba55fe862dce555d1a3bf1c55102d5a08a85b471f33406ad24b",
+    "bom": true,
+    "newline": "lf"
+  },
+  "Plain Craft Launcher 2/Pages/PageSpeedLeft.xaml": {
+    "han_stripped_sha256": "63ffb8d8e887cf86c161b0b9344fb724cf6049057ebee8b2446e0c85c9721f35",
+    "full_sha256": "f204029bf23c4969c828e56884f27909c3f32ff6d53900424de3a8fca069c628",
+    "bom": true,
+    "newline": "lf"
+  },
+  "Plain Craft Launcher 2/Pages/PageSpeedLeft.xaml.vb": {
+    "han_stripped_sha256": "6ade01a92ee2611c5bb948af52d67551daa82fbee7841fc753bede22429b5a69",
+    "full_sha256": "800d3c13d3368d0dc9466e55888ac60c2970bc752ba54a8466e3f18920ede5e3",
+    "bom": true,
+    "newline": "lf"
+  },
+  "Plain Craft Launcher 2/Pages/PageSpeedRight.xaml": {
+    "han_stripped_sha256": "074e7eb460e1ec0e1ef2b3c2ee9860b092064140a742ccef99bb68e5f5ecda91",
+    "full_sha256": "d47703fa499bb9226ae3bb18ec2e72ca1831a8a1e735382c1d76c7a3891f3317",
+    "bom": true,
+    "newline": "lf"
+  },
+  "Plain Craft Launcher 2/Pages/PageSpeedRight.xaml.vb": {
+    "han_stripped_sha256": "ab13cbde05ef927ec89872fd0600cd5f04fe727d716b8a8157ee6ca91e7f36da",
+    "full_sha256": "0b72e3c20e44af36fba329abb524bc84d1fe673b075779a09f1160d08104a085",
+    "bom": true,
+    "newline": "lf"
+  },
+  "Plain Craft Launcher 2/Resources/Custom.xaml": {
+    "han_stripped_sha256": "a38729ea6fe82ed94a54cfd1c57b529a35fc9581773d4d9e92f14f77c444381a",
+    "full_sha256": "98d91902e98176e90ba7b32ece6266a9244ec7b1f53b977ebf412677c1993220",
+    "bom": true,
+    "newline": "lf"
+  }
+}
